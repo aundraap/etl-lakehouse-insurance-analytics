@@ -1,6 +1,6 @@
 Project Summary  
 
-This project implements a production‑style ETL lakehouse for insurance claims and payments, built in Python and SQL on top of SQLite. It showcases a full Bronze → Silver → Gold pipeline, a star schema with surrogate keys, a semantic status layer, and a comprehensive data quality framework. The result is an analytics‑ready warehouse that supports real‑world questions like claim lifecycle analysis, payment behavior, and adjuster performance—backed by explicit integrity checks and reproducible scripts.
+This project simulates a real analytics engineering workflow for an insurance company. It ingests raw (mock) claims and payments data, cleans and models it through a Bronze → Silver → Gold architecture, and produces an analytics‑ready star schema with automated data quality checks. Built locally using Python, SQL, and SQLite, it mirrors the design patterns of an Azure Data Lakehouse—providing a cloud‑aligned alternative when a full Azure environment isn’t available. The result is a reproducible, well‑documented ETL lakehouse designed to answer real business questions around claim lifecycle, payment behavior, policy performance, and adjuster efficiency.
 
 ## 1. Project Overview
 
