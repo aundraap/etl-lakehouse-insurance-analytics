@@ -1,0 +1,1001 @@
+policy_type,risk_score,policy_status,property_location_type,service_region,start_date,end_date,premium_amount,policy_id
+Umbrella,Medium,Renewal,Suburban,SC-Lowcountry,5/14/2019,9/25/2027,"$4,610.11 ",8HE5AD4KQ08
+Commercial Property,High,Renewal,Rural,PA-Central,7/23/2020,11/15/2030,"$2,276.38 ",4QA0W67UW69
+Commercial Property,Medium,Lapsed,Suburban,MD-North,9/24/2021,2/12/2027,"$3,824.15 ",6WR8EF7FK90
+Commercial Property,Low,Cancelled,Rural,NC-Coastal,4/8/2019,5/29/2028,"$4,961.60 ",7Q18U27JW09
+Umbrella,Very High,Active,Remote,NC-Coastal,8/12/2019,12/28/2026,"$4,144.64 ",5ET0W29WU55
+Commercial Property,Low,Cancelled,Remote,NC-Coastal,9/23/2020,8/27/2025,"$1,089.93 ",5EV0EG6GY37
+Renters,High,Pending,Remote,MD-North,9/20/2022,5/8/2028,$625.44 ,8UD0CM1JV44
+Commercial Property,Very High,Renewal,Urban,MO-South,9/1/2021,4/9/2030,"$2,044.09 ",8V50YC3AG82
+Homeowners,Very High,Lapsed,,NC-Coastal,7/25/2022,1/18/2027,"$4,756.96 ",9AT3J38KV31
+Homeowners,Very High,Pending,Remote,MD-North,3/22/2022,11/8/2027,$422.36 ,1QE5JF0YC42
+Umbrella,,Cancelled,Rural,KS-Central,1/5/2022,3/13/2029,"$1,461.19 ",3RF8KR8PC72
+Umbrella,Medium,Active,Suburban,NC-Coastal,2/6/2022,8/12/2026,"$2,597.07 ",4RN2WG7YU60
+Commercial Property,Low,Active,,MD-North,5/22/2024,10/22/2027,"$3,230.98 ",7KW2DV8YN59
+Umbrella,Low,Renewal,Remote,KS-Central,2/12/2024,8/20/2026,"$4,590.85 ",7G09W63GG15
+Commercial Property,High,Active,Suburban,PA-Central,11/4/2021,11/3/2025,"$4,573.26 ",5HY8QY0RP44
+Farms,Low,Lapsed,Suburban,DE-East,2/18/2023,4/12/2028,"$1,322.96 ",8GC1Q26RD13
+Homeowners,Low,Lapsed,Rural,VA-Piedmont,2/22/2024,5/30/2030,"$4,614.75 ",1CN1N93JF67
+Renters,High,Renewal,Rural,MO-South,4/5/2020,1/18/2030,"$2,882.87 ",5Y43NF9DX77
+Umbrella,Medium,Renewal,Rural,KS-Central,7/2/2020,10/15/2029,"$2,414.70 ",6CQ9RD2KA78
+Commercial Property,Medium,Lapsed,,KS-Central,1/7/2022,11/25/2026,"$2,317.86 ",2YK4JE8QY60
+Renters,Medium,Pending,Urban,MO-South,6/11/2019,9/18/2025,"$2,510.34 ",1NG7FX1CC10
+Renters,High,Active,Remote,VA-Piedmont,8/5/2020,8/13/2029,"$1,961.00 ",4U98KE7JG45
+Commercial Property,,Lapsed,,NC-Coastal,4/4/2020,4/9/2026,"$3,712.64 ",8U48EJ1AX30
+Commercial Property,Very High,Cancelled,,VA-Piedmont,8/10/2024,6/12/2027,$919.86 ,2GR3MG1VV49
+Umbrella,Medium,Lapsed,Rural,VA-Piedmont,5/3/2023,6/4/2026,"$2,560.10 ",2QF6QV2DJ31
+Renters,Low,Lapsed,Remote,MO-South,12/11/2024,9/23/2030,"$4,739.13 ",6RG8H30UD72
+Commercial Property,,Lapsed,Urban,NC-Coastal,1/7/2021,4/30/2025,"$4,156.71 ",5UT8JP6WF13
+Renters,Very High,Active,Rural,MD-North,8/19/2019,5/6/2030,"$1,247.53 ",7N69GX6VY25
+Farms,Very High,Lapsed,Urban,DE-East,4/26/2019,4/26/2027,"$4,893.30 ",7G98PF9QU41
+Farms,High,Pending,Suburban,DE-East,1/17/2023,12/2/2026,$344.37 ,7M58QC0KR38
+Umbrella,,Pending,,MO-South,3/13/2022,7/18/2027,"$2,188.66 ",2QE7AR6VJ98
+Commercial Property,Medium,Renewal,Rural,VA-Piedmont,1/17/2021,9/30/2029,"$4,437.78 ",9GH7CD0HP76
+Umbrella,Low,Renewal,Suburban,DE-East,10/25/2019,8/28/2030,"$2,967.70 ",7XN4DV9AT46
+Umbrella,High,Renewal,Remote,SC-Lowcountry,1/1/2023,4/13/2025,$634.21 ,4UE8G21QH73
+Commercial Property,Medium,Lapsed,Suburban,KS-Central,8/13/2020,10/13/2030,"$3,515.35 ",1TV9N44FQ96
+Commercial Property,Very High,Lapsed,Rural,KS-Central,10/25/2019,1/31/2029,"$3,662.68 ",2QF7AT9AQ38
+Umbrella,Very High,Renewal,,KS-Central,10/25/2022,4/5/2027,"$4,621.07 ",1CH0CH4DY16
+Renters,Medium,Renewal,Urban,KS-Central,4/24/2024,12/12/2029,"$1,190.47 ",8UV7QN1UV77
+Umbrella,High,Lapsed,Urban,MO-South,1/19/2020,9/18/2030,"$1,507.78 ",2X92Q45CM45
+Homeowners,Medium,Renewal,Suburban,PA-Central,8/24/2022,7/31/2029,"$1,126.76 ",5PA6W47CF86
+Farms,High,Active,Rural,VA-Piedmont,5/19/2021,10/9/2030,"$1,505.26 ",3U61X47RF11
+,Low,Active,Suburban,MD-North,5/12/2020,2/24/2025,"$2,324.35 ",6DE5DX2KT40
+Farms,High,Pending,Remote,SC-Lowcountry,5/9/2024,6/1/2027,"$4,006.59 ",3G40KY1PM15
+Umbrella,,Pending,Suburban,VA-Piedmont,6/15/2022,7/20/2026,$785.79 ,2VP4T91VK91
+Umbrella,Very High,Lapsed,Remote,PA-Central,5/8/2020,4/10/2029,$751.78 ,4U12RY5DY70
+Commercial Property,High,Active,,PA-Central,7/7/2022,4/22/2027,"$4,733.88 ",7NY1PA0RF93
+Renters,High,Lapsed,Remote,DE-East,4/23/2022,12/17/2029,"$2,963.62 ",9HH5A86NR33
+Umbrella,Very High,Cancelled,Rural,VA-Piedmont,8/21/2019,11/7/2028,"$3,355.94 ",7C70JW3EH29
+,Very High,Lapsed,Urban,MO-South,2/1/2022,7/20/2025,"$2,273.02 ",4EU9RW7DT56
+Commercial Property,Low,Cancelled,Rural,NC-Coastal,10/19/2020,4/2/2030,"$2,302.46 ",7VY5EV1DK67
+Commercial Property,Low,Renewal,Rural,DE-East,3/25/2021,1/4/2029,"$2,640.30 ",8AR7WV4GK55
+Renters,High,Renewal,Remote,KS-Central,10/1/2022,5/12/2028,"$4,364.95 ",5MR9FM3TH00
+Homeowners,Very High,Lapsed,Rural,DE-East,8/17/2020,6/9/2027,"$4,899.34 ",1H85AY1YK82
+Homeowners,Medium,Renewal,Remote,DE-East,3/25/2021,4/8/2028,"$3,919.54 ",8QM4H50QD77
+Umbrella,High,Active,,NC-Coastal,1/16/2024,1/23/2025,"$3,107.35 ",3NE4UG7YX36
+Farms,Very High,Lapsed,Rural,NC-Coastal,1/25/2020,12/10/2029,"$4,920.38 ",2DR9RA4PJ39
+Renters,Medium,Cancelled,Rural,SC-Lowcountry,12/14/2020,2/8/2025,"$3,878.55 ",6YK8UH5PX69
+Umbrella,Very High,Cancelled,Rural,VA-Piedmont,11/25/2021,10/24/2030,$952.86 ,2XQ4UK8TK12
+Farms,High,Renewal,Suburban,MO-South,11/1/2020,9/10/2030,"$1,464.93 ",7A55AQ5KU25
+Umbrella,Low,Pending,Rural,DE-East,11/28/2023,1/21/2030,"$3,921.14 ",7KP8WK6YN01
+Renters,Medium,Pending,Urban,DE-East,6/30/2020,3/7/2027,"$1,968.50 ",7UA2KY2UW03
+Renters,Very High,Cancelled,Rural,NC-Coastal,10/30/2021,6/14/2027,"$3,777.29 ",5H56UC6HV70
+Homeowners,Medium,Lapsed,Rural,NC-Coastal,10/30/2021,11/22/2026,"$1,535.66 ",1E73D98FV89
+Renters,Low,Cancelled,Rural,KS-Central,10/19/2020,5/28/2028,"$4,898.77 ",1U98N62WT99
+Umbrella,Medium,Pending,Suburban,KS-Central,4/21/2021,4/22/2025,$567.91 ,7NH4K46XA09
+Commercial Property,Very High,Active,Rural,NC-Coastal,9/3/2019,6/23/2027,"$1,287.11 ",7W51T48UF16
+Renters,Low,Pending,Remote,SC-Lowcountry,3/4/2020,3/13/2027,$888.78 ,1GK5FY9NV41
+Homeowners,Low,Pending,Remote,MO-South,7/19/2019,8/1/2026,"$1,305.13 ",8V60GE2QH72
+Renters,Medium,Renewal,Rural,MO-South,7/22/2020,6/27/2026,$707.58 ,7GK5JU9HW30
+Umbrella,Low,Cancelled,Urban,DE-East,9/30/2020,12/8/2026,"$1,335.12 ",6RV4HN6DP06
+Homeowners,Low,Pending,Remote,DE-East,7/30/2022,5/7/2030,"$4,749.37 ",5J38VQ3DK46
+Renters,High,Cancelled,Urban,MD-North,8/10/2023,12/19/2027,"$4,008.16 ",7CN6VK7TR20
+Farms,,Renewal,Rural,PA-Central,6/18/2020,1/17/2026,$843.55 ,9EJ0WF6WH71
+Renters,High,Lapsed,Suburban,KS-Central,3/7/2019,9/7/2029,"$4,057.54 ",7CN4MT0MH25
+Homeowners,High,Lapsed,Suburban,NC-Coastal,12/20/2019,2/3/2028,"$3,660.52 ",8Q12R21FA02
+Umbrella,Very High,Renewal,Rural,MO-South,9/22/2019,5/6/2026,"$2,586.96 ",8HD3U70DA01
+Umbrella,High,Cancelled,,DE-East,8/13/2022,1/22/2027,"$2,196.43 ",4D28VE4XD24
+Umbrella,High,Renewal,Rural,NC-Coastal,2/2/2023,1/22/2025,$953.17 ,3HP1HA2CF28
+Umbrella,Low,Lapsed,Remote,MD-North,11/28/2019,5/13/2027,"$1,440.82 ",2MW4D97XC25
+Commercial Property,High,Cancelled,Suburban,MO-South,12/5/2023,11/30/2027,"$2,128.47 ",2N91JE0AJ53
+Farms,Medium,Active,Rural,MO-South,7/4/2023,8/29/2030,$959.13 ,6GY0UM8ND36
+,High,Renewal,Remote,MO-South,12/11/2023,2/18/2025,"$2,874.42 ",5TC0WH7PH78
+Farms,Low,Cancelled,Suburban,DE-East,3/13/2024,1/6/2027,"$2,517.64 ",3U54H42YP56
+Umbrella,Very High,Renewal,Remote,NC-Coastal,1/1/2019,11/18/2026,$860.49 ,3UE5G26FK14
+Renters,High,Active,Rural,DE-East,1/16/2019,8/15/2030,"$1,489.94 ",7EX0E36QF38
+Umbrella,High,Lapsed,Rural,NC-Coastal,2/9/2022,4/7/2025,"$4,322.07 ",3RE3U51GQ26
+Renters,Low,Renewal,Rural,DE-East,7/8/2024,3/30/2028,$577.05 ,4AP3J61QM60
+Commercial Property,Low,Lapsed,Rural,VA-Piedmont,12/29/2021,5/31/2030,"$1,391.65 ",7J50W92AA78
+Farms,Medium,Cancelled,Urban,KS-Central,10/16/2021,11/14/2029,"$2,033.06 ",6PT6MN9KV82
+Farms,Low,Renewal,Rural,DE-East,4/7/2021,6/24/2029,"$2,674.97 ",7GJ4YV2FR34
+,Very High,Lapsed,,KS-Central,7/9/2019,7/18/2028,"$3,820.09 ",4A53CV0TY85
+Umbrella,Medium,Lapsed,Rural,MD-North,1/6/2024,10/15/2025,"$2,332.92 ",3XU9HA0YY88
+Farms,Very High,Pending,Suburban,KS-Central,8/24/2023,6/2/2028,$627.43 ,7E40ND1FN80
+Homeowners,Very High,Pending,Urban,PA-Central,3/7/2019,2/15/2026,"$2,884.02 ",1R94VX8FU58
+Renters,High,Renewal,Urban,PA-Central,2/13/2023,3/6/2029,"$2,684.62 ",2FQ7KX0MH30
+Farms,Low,Active,Rural,SC-Lowcountry,10/19/2022,7/21/2026,"$4,806.97 ",5VW1V95UM73
+Farms,Low,Active,Remote,KS-Central,6/7/2020,8/8/2029,"$2,790.87 ",4Q17KN1TW82
+Farms,Very High,Lapsed,Rural,DE-East,2/4/2020,12/25/2026,"$4,539.77 ",9RU7QG4PG29
+Homeowners,Medium,Renewal,Rural,MO-South,10/18/2020,8/1/2028,"$3,948.93 ",8KK3H59GM57
+Commercial Property,High,Active,Urban,NC-Coastal,4/14/2023,10/22/2025,"$4,386.48 ",2CN0C85UR98
+Farms,Medium,Lapsed,Suburban,NC-Coastal,6/29/2020,12/1/2027,"$4,673.74 ",6N98DW9XA70
+Farms,Low,Renewal,Remote,NC-Coastal,8/28/2019,4/21/2028,$906.36 ,9VG0TK3AX78
+Renters,Medium,Active,Rural,PA-Central,6/26/2021,6/20/2025,$519.13 ,9W62QE5PE82
+Renters,Medium,Renewal,Suburban,DE-East,5/23/2023,10/27/2027,"$4,029.22 ",7TN7TT4JV98
+Farms,Medium,Active,Urban,KS-Central,12/6/2020,11/30/2027,"$3,975.87 ",4T15X79UE66
+Homeowners,Medium,Active,Rural,DE-East,1/17/2022,9/8/2028,"$1,890.96 ",9NR8XT3YC16
+Renters,High,Lapsed,Urban,MD-North,5/2/2022,12/26/2029,"$1,928.66 ",9G21J00HC11
+Renters,Medium,Renewal,Urban,VA-Piedmont,6/5/2021,5/21/2030,"$1,634.40 ",7P66X67DP24
+Commercial Property,Very High,Pending,Rural,VA-Piedmont,7/29/2023,10/21/2029,"$4,117.93 ",1JM3MT8NX10
+,High,Renewal,Rural,DE-East,7/11/2024,3/6/2026,$738.53 ,2YP9PV1NN41
+Homeowners,Very High,Active,Suburban,SC-Lowcountry,6/22/2023,10/6/2029,$793.96 ,3AV8KR1RH12
+Homeowners,Medium,Pending,Suburban,KS-Central,3/8/2019,2/24/2028,"$4,559.85 ",3WP5DW3DE40
+Commercial Property,Very High,Pending,Remote,MD-North,6/26/2021,10/14/2028,"$4,511.76 ",4RM6YF6KK12
+Commercial Property,,Cancelled,Suburban,SC-Lowcountry,12/19/2022,11/19/2029,"$1,423.43 ",6MJ3MQ6VT79
+Commercial Property,Low,Pending,Rural,PA-Central,10/6/2022,5/3/2029,"$3,001.67 ",8P48RA0GA78
+Umbrella,High,Active,Remote,SC-Lowcountry,6/12/2019,8/1/2028,$768.65 ,9A81AG8KU94
+Umbrella,Very High,Renewal,Suburban,PA-Central,9/8/2022,11/30/2027,"$4,630.23 ",7AX8DG4QQ73
+Commercial Property,High,Cancelled,Urban,MO-South,3/19/2019,3/22/2025,"$1,766.07 ",3PN6VA7PN65
+Umbrella,Medium,Cancelled,Suburban,DE-East,3/13/2024,8/8/2027,"$4,330.53 ",6DV0FK0DC05
+Umbrella,Very High,Lapsed,,PA-Central,3/8/2019,12/7/2028,"$2,980.48 ",4X85MD8RM30
+Farms,Medium,Cancelled,Rural,DE-East,12/18/2020,6/30/2029,$574.76 ,6TK7C26ED89
+Umbrella,High,Renewal,Suburban,SC-Lowcountry,11/23/2023,1/9/2027,$869.68 ,5QE4WX4CF43
+Homeowners,Low,Lapsed,Rural,MD-North,5/7/2023,2/17/2030,"$3,982.53 ",7JJ4VR2KX39
+Umbrella,Very High,Active,Urban,PA-Central,12/24/2023,11/4/2030,"$3,472.70 ",9NU1Q29HN36
+Renters,High,Cancelled,Suburban,NC-Coastal,10/3/2020,7/7/2026,"$4,286.39 ",4TK6EW9RA22
+Renters,Low,Pending,Suburban,KS-Central,1/14/2019,12/14/2029,$694.76 ,8F87Q68TU17
+Renters,Very High,Cancelled,Rural,PA-Central,3/19/2021,9/7/2029,"$2,188.06 ",8EM9UH6DH23
+Homeowners,Low,Cancelled,Remote,SC-Lowcountry,6/17/2022,2/22/2028,"$1,983.84 ",2VN7NM9UQ69
+Farms,High,Active,Suburban,PA-Central,3/5/2020,7/24/2025,$815.33 ,1N39U49CG22
+Homeowners,High,Cancelled,Rural,SC-Lowcountry,7/18/2019,5/14/2027,"$2,747.72 ",3X24V64JF03
+Homeowners,Low,Cancelled,Urban,SC-Lowcountry,3/9/2024,6/6/2026,"$3,667.01 ",3WJ6TN1XQ13
+Umbrella,Low,Renewal,Remote,PA-Central,7/3/2024,7/19/2029,"$3,823.04 ",3DR4F93MH38
+Homeowners,Medium,Active,Remote,SC-Lowcountry,3/31/2020,6/27/2026,"$4,214.58 ",8AE4EX5UG64
+Homeowners,High,Active,Remote,NC-Coastal,5/16/2021,3/21/2029,"$1,330.72 ",5JP3M84YW24
+Umbrella,Medium,Cancelled,Remote,MD-North,6/15/2022,5/10/2026,"$3,790.29 ",7RC4AJ2GX47
+Commercial Property,High,Cancelled,Rural,PA-Central,5/5/2021,9/3/2025,"$1,159.87 ",9G41U19VN57
+,Medium,Cancelled,,SC-Lowcountry,10/14/2019,12/27/2030,"$2,693.92 ",3RY3DY9VM79
+Renters,Very High,Lapsed,Rural,MO-South,11/25/2019,10/26/2025,"$1,432.65 ",4N26RN9AH02
+Homeowners,High,Lapsed,Suburban,SC-Lowcountry,11/7/2024,1/11/2030,"$1,276.24 ",4J17TC2EA75
+Umbrella,High,Active,Rural,NC-Coastal,10/26/2019,4/28/2028,"$3,427.87 ",8Q59AH8QQ44
+Renters,,Active,Urban,SC-Lowcountry,2/16/2024,5/7/2025,"$1,445.00 ",3DF7EK9QK69
+Farms,Very High,Pending,Suburban,KS-Central,9/5/2022,7/30/2027,"$2,380.97 ",2G22ET2WW12
+Commercial Property,Very High,Cancelled,Urban,MD-North,8/19/2023,1/2/2029,"$3,378.09 ",6F68WW5FV52
+Farms,Low,Cancelled,Suburban,NC-Coastal,12/11/2023,8/9/2030,"$1,937.80 ",4V25PE5VH55
+Commercial Property,High,Renewal,Remote,KS-Central,5/13/2022,1/9/2028,"$2,178.61 ",1HT0XC6UR32
+Umbrella,High,Pending,Remote,MO-South,6/21/2020,11/21/2026,"$4,716.12 ",8JE5G43GM05
+Umbrella,Very High,Renewal,Urban,MO-South,5/24/2021,9/9/2030,"$1,696.22 ",2R82D35DH61
+Umbrella,Medium,Renewal,Urban,MD-North,9/13/2024,7/17/2027,"$4,455.27 ",4YD5XY4MF52
+Umbrella,High,Pending,Suburban,KS-Central,1/16/2019,1/1/2030,"$4,823.62 ",8D65NN6VH58
+Farms,Medium,Cancelled,Rural,PA-Central,5/30/2022,8/30/2028,"$3,868.66 ",5NX1F75GK96
+Commercial Property,Medium,Renewal,Urban,DE-East,9/8/2022,7/4/2025,"$4,983.58 ",8FQ9NP0NF24
+Umbrella,Low,Pending,Remote,DE-East,7/2/2019,9/14/2027,"$2,529.39 ",5YQ4AU1MU24
+Commercial Property,Medium,Lapsed,Urban,VA-Piedmont,4/10/2023,7/2/2028,$460.47 ,7AC5QX1WF27
+Commercial Property,Medium,Pending,Urban,VA-Piedmont,3/18/2019,3/13/2028,"$1,220.94 ",9NU4CF2DE45
+Farms,Low,Cancelled,Urban,DE-East,5/30/2020,11/11/2028,$882.17 ,7FH5VQ7AQ36
+Farms,High,Lapsed,Rural,MO-South,7/14/2019,9/14/2030,"$2,467.21 ",1JG7FX8XQ57
+Homeowners,Very High,Lapsed,Suburban,VA-Piedmont,8/24/2020,3/22/2025,"$2,512.92 ",3EJ6J90YQ64
+Commercial Property,Medium,Renewal,Suburban,SC-Lowcountry,1/11/2021,8/8/2029,"$2,439.63 ",2N63ET1KE08
+Umbrella,Very High,Pending,Remote,NC-Coastal,1/6/2020,8/13/2025,"$3,645.29 ",3MP3W81GY80
+Farms,Medium,Renewal,Suburban,PA-Central,5/16/2023,3/1/2029,"$2,456.88 ",4KP0YM5PC42
+Umbrella,Medium,Cancelled,Remote,MD-North,12/31/2021,12/28/2029,"$1,771.20 ",6FA8VG6UV04
+Umbrella,High,Cancelled,Urban,NC-Coastal,12/11/2021,4/24/2026,"$4,237.45 ",4M43JF1YW36
+Farms,High,Pending,Remote,VA-Piedmont,12/6/2021,1/20/2026,"$3,399.29 ",6TK8HT8CV87
+Renters,Low,Pending,Urban,MD-North,7/26/2020,4/3/2025,"$3,370.73 ",5P84X82TJ16
+Homeowners,,Cancelled,Urban,PA-Central,3/14/2019,10/29/2026,"$3,594.82 ",3D12F34ME26
+Commercial Property,Low,Pending,Rural,DE-East,1/26/2020,12/22/2028,"$1,687.89 ",9WR9D39PF52
+Renters,Very High,Renewal,Urban,VA-Piedmont,2/11/2020,8/17/2030,"$3,514.42 ",4FP6W37KE76
+Farms,Medium,Renewal,Suburban,KS-Central,5/8/2019,11/3/2028,"$2,048.67 ",2YJ7UE8VK94
+Farms,High,Renewal,Suburban,MO-South,7/17/2023,4/18/2029,"$4,731.90 ",1AV5X93WV64
+Farms,Very High,Active,Remote,VA-Piedmont,11/20/2022,11/29/2028,$344.20 ,4FM9TQ5YV93
+Umbrella,Medium,Active,Rural,MO-South,1/12/2020,10/24/2029,"$3,833.84 ",5WN2UG1PJ78
+Commercial Property,Low,Pending,,VA-Piedmont,10/15/2021,4/27/2025,"$2,499.79 ",3KT2Q35YC25
+Renters,Low,Renewal,Urban,SC-Lowcountry,5/10/2024,9/1/2028,"$4,867.07 ",3CU1W50VD50
+Homeowners,Very High,Pending,Suburban,SC-Lowcountry,11/1/2024,10/12/2026,"$3,545.54 ",2A67TU3TU22
+Homeowners,Very High,Renewal,Suburban,PA-Central,4/30/2020,11/15/2026,"$4,146.32 ",1HR8U65XX98
+Homeowners,Medium,Pending,Rural,NC-Coastal,7/27/2024,3/27/2025,"$1,958.00 ",9AE9U81MQ29
+Farms,High,Active,,DE-East,5/15/2024,6/6/2028,"$3,860.00 ",3PD8UH4PP22
+Farms,High,Cancelled,Rural,MO-South,7/26/2024,1/23/2026,"$2,303.33 ",3KU0P37QQ01
+Homeowners,Low,Pending,Urban,SC-Lowcountry,8/9/2022,7/10/2028,"$4,304.43 ",3QU4TG6VC63
+Commercial Property,Medium,Renewal,Rural,VA-Piedmont,2/25/2021,11/13/2026,"$4,949.61 ",8H10X88TA92
+Renters,,Renewal,Remote,DE-East,12/27/2022,11/29/2029,"$1,640.78 ",3X49FK5UE06
+Umbrella,High,Renewal,Remote,MD-North,10/26/2019,10/15/2029,"$4,142.92 ",1G54MR1RN57
+Renters,High,Pending,Urban,MD-North,1/8/2022,8/25/2025,"$2,399.76 ",9A53QG5PQ78
+,Low,Lapsed,Suburban,MD-North,2/19/2019,5/5/2025,"$1,624.27 ",6A44JE1XM90
+Umbrella,High,Active,Rural,MO-South,9/17/2021,12/27/2027,"$3,526.09 ",5YC8TC6WT45
+Umbrella,Low,Pending,Urban,DE-East,11/10/2023,5/21/2025,"$3,989.51 ",6R13K90XT04
+Renters,Medium,Pending,Suburban,DE-East,8/28/2019,11/5/2027,"$4,926.23 ",6NU0KJ1WX17
+Farms,Low,Renewal,Remote,SC-Lowcountry,10/20/2021,12/22/2028,"$1,785.03 ",1AY7CG4FQ92
+Homeowners,High,Active,Rural,KS-Central,8/3/2022,1/19/2028,"$3,698.40 ",7D11D77WP88
+Umbrella,Very High,Pending,Suburban,MO-South,11/22/2023,10/15/2025,"$3,833.88 ",5KW1QE2VN22
+Homeowners,Very High,Pending,Rural,MO-South,6/29/2019,9/29/2027,"$3,272.03 ",8EC4C98QM85
+Commercial Property,High,Renewal,Urban,VA-Piedmont,11/21/2021,7/12/2028,"$4,805.46 ",6WC6UF3CU65
+Homeowners,High,Pending,Suburban,MO-South,2/8/2019,6/8/2025,"$1,336.34 ",8YY2K38WY24
+Commercial Property,Low,Renewal,Remote,NC-Coastal,5/29/2024,4/6/2029,"$2,431.12 ",8HF2E66EW60
+Commercial Property,High,Active,Suburban,MD-North,12/21/2020,8/12/2025,$348.48 ,5D76CQ6UC91
+Umbrella,High,Active,Rural,MO-South,1/23/2022,12/6/2028,"$3,053.23 ",1X08H35VX66
+Renters,Medium,Pending,Suburban,MO-South,4/4/2021,10/4/2030,"$4,955.03 ",7F89PX5PC63
+Renters,Very High,Cancelled,Remote,DE-East,10/3/2023,10/31/2029,"$2,158.68 ",4TD1G50VN04
+Homeowners,Very High,Cancelled,Remote,DE-East,3/29/2021,10/4/2030,$925.30 ,8Y36YN8ET16
+Homeowners,,Pending,Urban,MO-South,4/8/2019,3/12/2029,"$1,690.31 ",5AD9YD8CM63
+Umbrella,,Renewal,Rural,MO-South,4/21/2020,6/9/2030,"$3,794.64 ",1JF2P52GC52
+Farms,Very High,Active,Remote,PA-Central,8/16/2019,3/22/2026,"$3,732.53 ",1GR3P21KF59
+Umbrella,Low,Active,Remote,DE-East,12/12/2022,9/5/2025,"$3,684.53 ",9QH9PJ9VW00
+Umbrella,Medium,Pending,Rural,MO-South,8/10/2023,6/22/2028,"$3,805.48 ",9FD3J83QY16
+Renters,Medium,Lapsed,Suburban,NC-Coastal,10/10/2022,5/29/2025,"$3,461.82 ",6VU4HM1EW23
+Commercial Property,Very High,Renewal,Urban,VA-Piedmont,7/7/2024,11/4/2025,"$2,264.33 ",3GF0NU5WM81
+Farms,Low,Lapsed,Remote,SC-Lowcountry,10/1/2021,10/22/2029,"$3,074.23 ",5CN6AM2WX42
+Renters,High,Cancelled,Urban,SC-Lowcountry,2/20/2019,10/2/2027,"$4,347.54 ",6NW1R90EV54
+Homeowners,Very High,Pending,Rural,KS-Central,1/25/2021,11/16/2026,"$4,664.27 ",5TX6PT0KY58
+Commercial Property,Medium,Active,Suburban,DE-East,11/9/2024,8/13/2027,"$4,612.64 ",3XE6EG1WH28
+Homeowners,Low,Active,Suburban,MO-South,7/31/2023,4/3/2029,$885.61 ,7R24RQ2JE00
+Homeowners,Very High,Cancelled,Remote,SC-Lowcountry,7/8/2021,8/15/2028,"$4,962.14 ",3QD8GY9GC28
+Renters,High,Renewal,Suburban,KS-Central,8/19/2023,7/29/2030,"$3,171.87 ",6DK9TR8WN76
+Homeowners,Medium,Cancelled,,NC-Coastal,5/25/2022,5/19/2030,"$1,410.71 ",3J90G31RK21
+Renters,Low,Lapsed,,MD-North,2/14/2021,1/15/2025,"$2,637.62 ",3Y77J70QP78
+Farms,High,Lapsed,Urban,MO-South,11/28/2021,4/12/2028,"$2,872.08 ",7ET5GE0QV06
+Umbrella,Medium,Pending,Suburban,DE-East,8/7/2021,8/27/2028,"$3,618.23 ",1DD1UY9QD61
+Homeowners,Medium,Active,Urban,MO-South,6/6/2024,3/4/2029,"$4,788.69 ",6Q72D50KT10
+Homeowners,High,Active,Suburban,MO-South,6/25/2019,6/6/2026,"$1,203.96 ",8FH9PM8FW21
+Farms,Low,Active,Urban,MO-South,4/17/2021,3/9/2028,"$4,900.00 ",9GY8QV6FN29
+Homeowners,Medium,Lapsed,Rural,SC-Lowcountry,6/20/2023,1/11/2029,"$2,785.85 ",3D97GP7DU28
+Renters,Medium,Renewal,Rural,MO-South,8/30/2021,2/27/2027,$881.05 ,7AJ5VF0NK96
+Farms,Low,Cancelled,Remote,MD-North,7/19/2020,4/13/2027,"$2,058.85 ",2GK3EP7JA61
+Homeowners,Low,Pending,Urban,VA-Piedmont,7/29/2024,5/28/2030,$659.24 ,3AQ3HA8XN55
+Homeowners,Low,Cancelled,Suburban,SC-Lowcountry,5/17/2021,6/29/2030,"$2,799.30 ",2D71W53DE27
+Homeowners,Very High,Renewal,Urban,SC-Lowcountry,10/30/2022,6/25/2030,"$4,031.38 ",2A14AC1EP09
+Homeowners,Medium,Cancelled,Suburban,SC-Lowcountry,9/5/2022,5/28/2030,$590.55 ,4XU2PA0KY57
+Commercial Property,Very High,Renewal,Urban,DE-East,6/18/2023,10/4/2029,"$3,005.19 ",1D07YX0WK06
+Homeowners,Low,Renewal,Suburban,PA-Central,6/3/2024,9/9/2025,"$3,790.54 ",9QX4V34HX82
+Farms,High,Lapsed,Suburban,PA-Central,11/13/2020,3/1/2026,"$1,417.91 ",1XY2XH7TW31
+Renters,Low,Pending,Rural,SC-Lowcountry,5/13/2023,12/17/2028,"$2,130.03 ",3QM8KQ8TM37
+Renters,High,Cancelled,Remote,NC-Coastal,7/1/2021,2/27/2029,"$1,965.82 ",5E31JW4KP35
+Commercial Property,Very High,Cancelled,Urban,SC-Lowcountry,4/17/2019,5/25/2029,"$1,273.93 ",1GV8GD3UM94
+,Very High,Cancelled,Rural,MD-North,5/3/2022,3/5/2030,"$4,754.20 ",2RF5FJ8MF98
+Commercial Property,Low,Pending,Suburban,SC-Lowcountry,2/24/2023,4/16/2025,$431.61 ,1CU3NQ7AU03
+Farms,Medium,Pending,Urban,MO-South,1/20/2024,1/26/2029,"$1,709.18 ",8AC4QM1NA11
+Farms,Medium,Cancelled,Urban,DE-East,5/1/2022,7/19/2026,"$2,451.09 ",8GR4TU2MK83
+Renters,Very High,Cancelled,Suburban,DE-East,7/3/2020,4/21/2026,"$1,855.65 ",4RD8GG4TH68
+Homeowners,High,Pending,,PA-Central,4/25/2019,2/10/2027,"$2,377.01 ",4VK1WX6RM62
+Homeowners,Medium,Renewal,Urban,NC-Coastal,8/22/2021,1/10/2028,"$4,101.79 ",2Y39KT7HQ98
+Farms,High,Lapsed,Urban,KS-Central,12/6/2022,2/11/2028,$523.64 ,6N79C96GR28
+Umbrella,Low,Cancelled,Urban,DE-East,5/16/2024,2/13/2025,"$1,338.18 ",8WC8AH0FJ54
+Renters,Very High,Lapsed,,KS-Central,1/5/2020,11/23/2028,"$1,196.88 ",2JP9PV5EQ95
+Farms,High,Lapsed,Urban,DE-East,12/14/2024,10/21/2025,"$3,536.98 ",7YA2HJ9HC98
+Umbrella,Very High,Cancelled,Rural,SC-Lowcountry,5/14/2021,5/28/2029,$512.60 ,9K67PC2CY86
+Umbrella,Medium,Renewal,Remote,VA-Piedmont,1/24/2019,1/22/2029,"$1,670.21 ",5RU3PF6GR65
+Umbrella,Medium,Renewal,Suburban,MO-South,12/23/2021,2/14/2030,"$2,858.30 ",4J67DJ9HK44
+Umbrella,Low,Renewal,,NC-Coastal,7/28/2022,11/19/2029,"$4,010.39 ",2A34F75AV42
+Renters,High,Renewal,Remote,MO-South,8/27/2019,10/8/2030,$381.42 ,7AQ9T85CU82
+Renters,Very High,Cancelled,Rural,VA-Piedmont,11/10/2022,2/18/2025,"$1,120.66 ",2WT5X23FA76
+Commercial Property,Low,Renewal,Urban,KS-Central,6/5/2023,9/18/2030,"$1,894.64 ",4KY0Y02QA38
+Farms,,Lapsed,Urban,PA-Central,7/22/2023,11/10/2026,$339.71 ,7DN0FY2QD36
+Farms,Low,Renewal,Suburban,DE-East,7/31/2019,11/23/2027,"$3,101.99 ",3C53HN8RE94
+Farms,Very High,Renewal,Remote,VA-Piedmont,7/12/2021,12/14/2030,$604.13 ,4E22Y50RH67
+Commercial Property,High,Renewal,Remote,SC-Lowcountry,2/7/2023,5/30/2030,"$2,211.98 ",3YT9X61FM45
+Umbrella,Low,Pending,Urban,MD-North,11/7/2021,4/20/2025,"$3,565.49 ",7AC3KT0AR72
+Homeowners,Medium,Renewal,Remote,DE-East,10/21/2022,3/26/2028,"$2,752.27 ",6FJ3UH9CH57
+Commercial Property,Medium,Renewal,Urban,NC-Coastal,12/4/2019,8/26/2028,"$3,430.38 ",9K34HC3VR03
+Homeowners,Very High,Lapsed,Rural,KS-Central,12/31/2019,5/29/2030,$898.53 ,1FJ8C22NR87
+Renters,Low,Renewal,Remote,DE-East,2/22/2020,5/7/2029,"$4,280.62 ",9FM4MV7KD32
+Umbrella,Medium,Active,Rural,SC-Lowcountry,7/27/2024,5/10/2027,"$4,908.17 ",1QR7D37DQ79
+Homeowners,Low,Cancelled,Remote,MD-North,11/18/2019,9/3/2027,$321.53 ,8MH2DF4XG61
+Umbrella,Very High,Active,Suburban,MD-North,6/28/2019,9/15/2030,$583.76 ,6TY8D11YD32
+Homeowners,Low,Cancelled,Rural,PA-Central,4/23/2022,6/29/2028,"$2,786.23 ",5WT4TM6FF35
+Umbrella,Low,Pending,Suburban,VA-Piedmont,7/7/2020,8/29/2030,"$1,743.95 ",4WP8KT3PV98
+Homeowners,,Cancelled,Rural,SC-Lowcountry,9/2/2021,10/18/2030,"$4,853.17 ",2HC8K44FT31
+,High,Active,Suburban,VA-Piedmont,3/24/2024,6/12/2029,$861.39 ,1RJ8V65UJ94
+Homeowners,Medium,Renewal,Suburban,MO-South,7/22/2021,2/8/2029,"$1,733.66 ",8J18AY9YJ91
+Commercial Property,Medium,Renewal,Remote,MO-South,1/31/2023,12/12/2025,"$2,745.12 ",2K94F86GX32
+Homeowners,Medium,Lapsed,Urban,PA-Central,12/10/2020,1/20/2028,"$3,142.26 ",7M74RY6VM69
+Renters,Medium,Cancelled,Rural,KS-Central,5/27/2023,8/9/2027,"$1,726.68 ",9P27WF5JW46
+Renters,High,Cancelled,Remote,SC-Lowcountry,7/23/2023,3/23/2027,"$3,506.04 ",7N95V69JY31
+,Medium,Cancelled,Urban,MO-South,10/3/2023,8/8/2027,"$3,789.19 ",1EQ4GV2HR88
+Umbrella,Very High,Renewal,Remote,DE-East,11/17/2024,10/18/2030,"$2,330.62 ",2WK4J57WE46
+Farms,Low,Renewal,Urban,NC-Coastal,2/17/2019,1/14/2028,"$4,427.69 ",3VN1DU5UF79
+Umbrella,High,Active,Rural,MO-South,2/21/2022,4/22/2027,"$2,069.07 ",1P46AF8JY55
+Renters,High,Lapsed,Urban,VA-Piedmont,3/13/2019,12/3/2026,"$4,345.61 ",1WR9N69CR21
+Commercial Property,High,Active,Suburban,PA-Central,5/7/2022,4/29/2025,"$1,263.68 ",5WM7FV8PW56
+Homeowners,Medium,Active,Remote,SC-Lowcountry,8/10/2022,1/14/2028,"$2,484.01 ",2J65EP3CH70
+Umbrella,Medium,Cancelled,Remote,VA-Piedmont,4/7/2021,8/8/2028,"$4,640.48 ",2WK1W74QH22
+Homeowners,Medium,Renewal,Remote,VA-Piedmont,7/22/2020,1/25/2025,"$4,433.96 ",2U51F63CK27
+Farms,High,Cancelled,Remote,MD-North,6/23/2022,2/10/2026,"$2,393.92 ",5YP5TP2FA80
+Commercial Property,,Lapsed,Urban,MO-South,12/7/2024,2/28/2026,"$1,592.92 ",8UF1T85XA50
+Farms,Very High,Pending,Suburban,VA-Piedmont,12/22/2021,12/8/2029,"$4,873.83 ",4QJ3YY2UG27
+Renters,Very High,Cancelled,Rural,SC-Lowcountry,5/7/2023,11/26/2026,"$3,522.73 ",9MD6Y75PH98
+Umbrella,Medium,Renewal,Remote,KS-Central,5/23/2023,6/28/2027,"$1,774.38 ",9X56VW5GX84
+Homeowners,Medium,Cancelled,Remote,NC-Coastal,4/2/2021,5/30/2028,"$4,735.99 ",9X58UA4RF51
+Commercial Property,Medium,Pending,Rural,MD-North,11/15/2020,10/5/2026,"$4,469.14 ",8CU2HX8XF45
+Homeowners,Low,Pending,Urban,DE-East,11/30/2019,5/27/2029,"$4,778.74 ",8YP7WE5YJ32
+Farms,Very High,Cancelled,Urban,MO-South,8/19/2021,4/2/2027,$910.08 ,2VN1E52NT25
+Homeowners,Low,Renewal,Remote,VA-Piedmont,11/26/2020,12/11/2026,"$4,713.04 ",1C55KK5KC84
+Commercial Property,Low,Pending,Rural,DE-East,9/1/2022,10/8/2030,"$2,529.82 ",5YY8JQ1KX25
+,Medium,Lapsed,Suburban,VA-Piedmont,11/3/2023,5/16/2026,$869.85 ,6NC7G05JU89
+Commercial Property,Low,Renewal,Suburban,SC-Lowcountry,8/29/2023,9/9/2029,"$1,292.57 ",6T84N97PY11
+Farms,Medium,Active,Suburban,SC-Lowcountry,6/3/2019,6/8/2025,"$4,537.04 ",6GF1RN9AG80
+Homeowners,High,Active,Suburban,DE-East,3/14/2021,6/12/2025,"$3,135.55 ",3FH6H79CR68
+,Very High,Cancelled,Remote,MO-South,9/22/2024,1/17/2030,"$1,745.17 ",3J16HH0TA96
+Homeowners,Medium,Renewal,Rural,KS-Central,9/1/2020,1/23/2025,"$1,523.83 ",3CM5X67CM70
+Commercial Property,High,Pending,Suburban,MO-South,1/13/2023,7/7/2027,$999.23 ,2CA1XX3JV28
+Umbrella,Medium,Renewal,Rural,MO-South,9/25/2020,1/13/2030,"$3,399.66 ",9P43NE0GV89
+Umbrella,Very High,Active,Suburban,DE-East,3/2/2019,5/4/2025,"$4,558.53 ",6P40YX2TJ65
+Homeowners,High,Pending,Urban,NC-Coastal,10/13/2023,8/6/2030,"$3,334.94 ",3KN6MP9WQ25
+Homeowners,High,Active,Urban,NC-Coastal,6/19/2020,4/12/2028,"$4,645.13 ",3Y90PV3WT61
+Farms,Medium,Active,Urban,DE-East,9/2/2019,10/24/2025,"$3,613.46 ",1VM6FU4YM18
+Umbrella,Very High,Lapsed,Rural,PA-Central,2/26/2019,10/11/2025,"$1,984.90 ",9UX5VV7WF86
+Commercial Property,High,Renewal,Suburban,VA-Piedmont,11/11/2022,9/7/2030,"$1,002.60 ",2AP2PW5YT93
+Homeowners,Low,Active,Remote,NC-Coastal,1/30/2024,2/8/2030,"$1,708.44 ",1MD3CT8XW20
+Renters,Low,Cancelled,Rural,MD-North,3/19/2021,7/22/2027,"$3,268.25 ",5EC1V86QU64
+Renters,High,Pending,Rural,MO-South,8/12/2020,8/19/2027,"$4,603.06 ",2N59QJ9YA39
+Renters,Low,Active,Rural,NC-Coastal,5/9/2020,4/19/2025,"$1,002.88 ",6WT7NH3YQ36
+Renters,Medium,Renewal,Rural,PA-Central,10/13/2021,11/7/2025,"$1,245.84 ",1NF8R66KT72
+Commercial Property,Very High,Cancelled,Remote,VA-Piedmont,10/17/2019,2/25/2025,$448.38 ,9KU6CH5CM13
+Farms,Medium,Lapsed,Suburban,MD-North,1/24/2021,12/3/2028,$527.46 ,9FQ8VT7DM06
+Commercial Property,Very High,Lapsed,Suburban,NC-Coastal,3/26/2020,5/19/2029,"$2,237.13 ",8W09A61WH30
+Farms,High,Pending,Rural,DE-East,4/26/2021,12/28/2028,$577.96 ,2YW3XK0MX69
+Farms,Low,Pending,Suburban,PA-Central,5/3/2019,10/15/2025,"$1,892.74 ",7WC8JC8AJ96
+Renters,,Lapsed,Rural,PA-Central,4/24/2023,2/15/2030,"$4,651.84 ",7FJ0CT2EE54
+Homeowners,Low,Renewal,Rural,KS-Central,9/8/2020,11/19/2030,"$1,885.58 ",8XM1C81MV54
+Umbrella,Very High,Active,Urban,NC-Coastal,11/8/2024,3/11/2026,"$1,503.79 ",1UF7AC9KF30
+Renters,Very High,Cancelled,Rural,DE-East,4/6/2021,7/31/2029,"$1,755.51 ",9U07X84HD63
+Commercial Property,Very High,Lapsed,Suburban,MO-South,12/25/2023,6/29/2025,"$4,970.44 ",8XN5VC4RR36
+Umbrella,High,Renewal,Suburban,VA-Piedmont,2/24/2022,5/19/2025,"$4,685.67 ",3MP5KP5GA38
+,Low,Renewal,Remote,DE-East,5/2/2023,6/15/2026,"$2,951.41 ",5E76JG7XY39
+Farms,Very High,Lapsed,Urban,SC-Lowcountry,12/24/2021,7/12/2029,"$1,846.56 ",7XA1GF8QD20
+Commercial Property,Medium,Cancelled,,VA-Piedmont,8/21/2021,8/28/2028,"$3,986.63 ",9QA9AW0GE50
+Farms,Low,Renewal,Urban,MO-South,12/11/2020,9/26/2026,"$2,997.80 ",9G96A78WF54
+Commercial Property,Low,Lapsed,Urban,PA-Central,9/13/2021,9/1/2030,"$3,107.45 ",1T82FY7UQ91
+Umbrella,Medium,Active,Suburban,SC-Lowcountry,5/18/2022,7/21/2029,$946.53 ,7PV0YK0TA71
+Renters,High,Pending,Suburban,SC-Lowcountry,7/15/2024,4/13/2030,"$1,797.20 ",4JU3PV1NJ10
+Homeowners,Medium,Pending,Urban,VA-Piedmont,5/10/2021,10/30/2030,"$2,277.64 ",4CU0K39MT38
+Renters,High,Lapsed,Rural,SC-Lowcountry,11/2/2022,9/20/2026,"$4,962.56 ",8UG3YX2JW95
+Umbrella,High,Cancelled,Urban,MO-South,10/11/2023,8/25/2026,"$3,593.33 ",1AD1GT6MQ19
+Umbrella,Medium,Active,Urban,PA-Central,10/28/2024,3/2/2030,"$3,476.91 ",7FF9GG5QW99
+Renters,Medium,Active,Suburban,VA-Piedmont,2/2/2021,3/6/2026,"$2,247.32 ",8T87EV5PK73
+Farms,,Cancelled,Urban,PA-Central,2/5/2020,5/10/2025,"$1,859.53 ",2Q22N54EH80
+Renters,Medium,Pending,,KS-Central,8/14/2023,7/27/2026,"$3,525.30 ",5WX2NE3NJ59
+Umbrella,Medium,Cancelled,Rural,KS-Central,6/21/2023,11/16/2026,"$1,792.20 ",5QD8W44FD59
+Renters,,Renewal,Suburban,KS-Central,4/11/2019,12/14/2026,"$2,926.05 ",2FN1VY9MR94
+,Low,Active,,MD-North,11/1/2019,3/17/2028,$639.47 ,8DU0T04KC51
+Homeowners,Medium,Active,Remote,MD-North,12/20/2024,9/27/2029,"$2,105.29 ",8YG6Y04MD34
+Farms,High,Lapsed,Remote,DE-East,1/14/2020,5/2/2030,"$2,962.74 ",7J33KQ2MF04
+Farms,Low,Renewal,Rural,KS-Central,3/30/2020,10/25/2030,"$1,858.15 ",7GA0W40XY16
+Homeowners,Low,Active,Rural,PA-Central,8/23/2022,10/22/2030,"$4,866.92 ",8NN2F90GD12
+,Very High,Cancelled,Remote,VA-Piedmont,10/30/2019,8/29/2027,"$1,804.83 ",4KG1JV9YK97
+Renters,Medium,Cancelled,Urban,VA-Piedmont,11/1/2019,5/15/2026,"$3,763.62 ",8XE9RX6FY82
+Umbrella,High,Lapsed,Urban,MD-North,5/6/2019,3/7/2027,"$1,001.88 ",2XQ6V06NH70
+Renters,High,Active,Rural,VA-Piedmont,1/3/2019,5/23/2025,"$2,240.26 ",6JX2T81XR11
+Umbrella,High,Cancelled,Urban,NC-Coastal,7/21/2019,6/29/2029,"$4,346.93 ",5E83XD2CV63
+Umbrella,Medium,Active,Urban,DE-East,2/5/2022,10/24/2027,"$4,171.13 ",6MC5NW4YD37
+Commercial Property,Very High,Lapsed,Rural,DE-East,5/8/2024,2/28/2027,"$1,089.39 ",5E14NY6CU71
+Commercial Property,Medium,Cancelled,,VA-Piedmont,1/12/2024,9/6/2026,$932.72 ,5VN0XV7RE38
+Commercial Property,Medium,Renewal,Rural,MD-North,8/13/2019,4/12/2030,$872.46 ,9GE4GM3UX23
+Commercial Property,High,Renewal,Suburban,NC-Coastal,5/6/2021,10/3/2030,"$2,922.21 ",3D49M92NE70
+Renters,Very High,Renewal,Suburban,KS-Central,8/7/2021,8/23/2028,"$1,424.30 ",2PY5FR7KT52
+Homeowners,Low,Cancelled,Suburban,SC-Lowcountry,5/26/2021,1/31/2025,"$4,543.03 ",3AC8G83WY87
+Commercial Property,Very High,Pending,Rural,NC-Coastal,12/21/2024,6/16/2027,"$3,219.66 ",1Q93MX3KT61
+Umbrella,Low,Renewal,,NC-Coastal,1/30/2022,1/17/2029,"$2,245.12 ",5NE0WF2PA75
+Umbrella,Very High,Pending,Urban,DE-East,3/3/2021,5/21/2025,"$2,970.88 ",9VY2EY6EM37
+Commercial Property,Very High,Cancelled,Suburban,KS-Central,3/24/2019,12/27/2028,"$3,129.21 ",2XT0YW1FF80
+Umbrella,,Pending,Rural,NC-Coastal,12/14/2022,10/16/2029,"$1,686.57 ",3AX6G42PP07
+Commercial Property,Medium,Cancelled,Remote,VA-Piedmont,7/24/2021,6/4/2030,"$2,363.42 ",8JN4UA1XU75
+Farms,Medium,Pending,Suburban,NC-Coastal,7/24/2022,3/21/2026,"$3,792.02 ",6FW5JH8MV17
+Homeowners,High,Cancelled,Remote,KS-Central,4/12/2023,10/12/2025,"$3,901.73 ",2KU3N95XF21
+Commercial Property,Low,Active,Remote,NC-Coastal,10/24/2023,11/7/2029,"$4,136.94 ",4NP1R33QK94
+Umbrella,High,Cancelled,Remote,KS-Central,2/8/2019,8/30/2026,"$4,916.84 ",3V33Y52NY72
+Farms,Low,Active,Suburban,KS-Central,5/1/2020,4/2/2026,"$2,340.82 ",4M46N50HE56
+Farms,High,Pending,Suburban,VA-Piedmont,4/2/2024,9/27/2026,"$3,328.59 ",1RR6F42JE79
+Homeowners,Very High,Pending,Urban,VA-Piedmont,1/27/2024,1/20/2025,"$2,593.51 ",2DK4QX1RQ75
+Farms,Low,Renewal,Remote,MO-South,8/26/2024,10/7/2026,"$1,229.46 ",4N72DK8RV42
+Commercial Property,Very High,Lapsed,Suburban,MO-South,4/20/2019,7/12/2028,"$3,056.36 ",7XG8JJ5VU70
+Commercial Property,,Cancelled,Suburban,KS-Central,2/28/2022,12/18/2028,$677.23 ,4GT8P23JQ93
+Commercial Property,Medium,Active,Remote,MO-South,8/12/2022,12/16/2026,$715.14 ,9AJ4DX6CK21
+Homeowners,Very High,Active,Urban,MO-South,12/15/2021,12/24/2026,"$2,105.26 ",9H01E18NA95
+Homeowners,Medium,Renewal,Urban,MD-North,10/6/2022,10/28/2029,$395.71 ,2FU3AA5NP05
+Farms,Medium,Active,Suburban,PA-Central,1/9/2020,7/14/2026,"$2,139.45 ",8MM6KH5VG38
+Umbrella,Medium,Active,Urban,SC-Lowcountry,10/2/2019,12/22/2030,"$1,197.83 ",5JT4A84FD01
+Commercial Property,Very High,Renewal,Urban,PA-Central,2/10/2024,5/30/2029,"$4,274.19 ",8WF5RF6UD86
+Renters,Medium,Renewal,Rural,NC-Coastal,10/30/2023,5/23/2027,$349.65 ,8NJ1XQ5DR46
+Homeowners,Medium,Active,Urban,DE-East,7/13/2019,10/5/2027,"$4,388.95 ",6HG7YM3WY47
+Homeowners,Medium,Active,Rural,KS-Central,5/19/2021,5/3/2026,$872.70 ,2U82MD5HH29
+Commercial Property,Very High,Active,Remote,SC-Lowcountry,12/25/2021,1/4/2029,"$2,419.38 ",3NR8Y38JE56
+Renters,Low,Cancelled,Remote,DE-East,8/17/2024,3/22/2029,$362.38 ,7KV9FE6TP58
+Farms,Medium,Active,Remote,MD-North,1/22/2019,7/18/2025,"$4,198.84 ",1ET9C83DX18
+Commercial Property,High,Pending,Remote,NC-Coastal,10/11/2022,6/29/2025,"$3,078.10 ",9MA4MH5TN97
+Umbrella,Medium,Cancelled,Urban,VA-Piedmont,9/15/2022,11/25/2026,"$2,645.35 ",3RV3DM1UA39
+Homeowners,High,Active,Rural,SC-Lowcountry,3/15/2020,12/2/2029,"$4,559.72 ",9QH1DA6CV07
+Umbrella,Very High,Lapsed,Remote,MD-North,8/10/2022,10/15/2028,"$2,550.19 ",4FF7D97ET77
+Farms,Very High,Cancelled,Rural,KS-Central,8/15/2020,10/21/2026,$803.46 ,2NW0EN3DY19
+Homeowners,Very High,Active,Suburban,KS-Central,2/9/2021,8/7/2029,"$2,309.66 ",4PF2KC9YM53
+Homeowners,High,Renewal,Suburban,KS-Central,1/3/2019,12/10/2030,"$1,620.07 ",1E51T87NK50
+Umbrella,Medium,Renewal,Suburban,VA-Piedmont,4/19/2022,4/5/2028,"$4,448.83 ",6EW6N37AH97
+Farms,High,Lapsed,Rural,SC-Lowcountry,5/12/2021,9/11/2026,"$3,054.04 ",7PQ1W64YT55
+Umbrella,Low,Cancelled,Remote,VA-Piedmont,11/22/2024,10/21/2029,"$1,383.14 ",7FR7NR9VK98
+Renters,Medium,Renewal,Remote,VA-Piedmont,11/18/2019,6/24/2029,"$1,211.16 ",6VN8FC8MJ74
+Renters,Low,Cancelled,Remote,PA-Central,11/12/2019,12/15/2028,"$2,295.81 ",1ER0VX0AW62
+Farms,Low,Cancelled,Urban,KS-Central,8/7/2020,1/11/2030,"$3,734.53 ",7CT5TR8DH14
+Farms,High,Cancelled,Rural,VA-Piedmont,11/9/2024,8/31/2029,"$2,016.79 ",8NP1D95HP53
+Farms,Very High,Renewal,Rural,SC-Lowcountry,3/26/2022,7/18/2028,"$1,092.25 ",5XY3YT9WG66
+Commercial Property,Very High,Lapsed,Suburban,PA-Central,11/24/2022,2/27/2029,"$1,412.90 ",4YW5GJ5DE46
+Umbrella,Very High,Pending,Urban,PA-Central,5/28/2022,10/28/2029,$323.11 ,3XD9WU8JV01
+Commercial Property,Very High,Pending,Remote,VA-Piedmont,2/15/2022,11/15/2029,"$4,860.58 ",1K94PM3NU51
+Renters,High,Cancelled,Remote,KS-Central,4/3/2023,2/18/2029,"$1,689.53 ",1Q22QM4AJ06
+Homeowners,Medium,Renewal,,KS-Central,11/30/2020,3/27/2027,"$3,101.55 ",6EH7Y81TD96
+Farms,Medium,Active,Rural,VA-Piedmont,7/30/2024,3/11/2027,$720.50 ,6EC6RX1KN64
+Renters,Medium,Renewal,Suburban,MO-South,4/17/2022,3/15/2029,"$1,891.23 ",6E69CD7KT79
+Renters,Medium,Active,Remote,NC-Coastal,11/19/2024,1/31/2030,$954.76 ,5NU5V62FV38
+Umbrella,,Renewal,,NC-Coastal,1/26/2021,4/1/2029,"$3,759.69 ",9NJ6A03UG52
+Umbrella,Very High,Pending,Remote,NC-Coastal,6/29/2023,6/19/2026,"$2,124.03 ",4JJ7N04CD10
+Umbrella,High,Lapsed,Remote,DE-East,12/25/2022,5/26/2026,"$3,489.56 ",6HW2UJ9HG98
+Umbrella,Low,Pending,Rural,MD-North,10/12/2022,3/26/2026,"$1,613.18 ",3CK2WM0TT00
+Umbrella,Low,Cancelled,Remote,MO-South,10/29/2023,5/20/2027,$475.47 ,7QG9EU8QP22
+Commercial Property,Very High,Active,Urban,MD-North,3/8/2022,1/4/2028,"$2,201.47 ",6MF8JT9RG34
+Renters,Low,Active,Remote,KS-Central,1/10/2019,5/18/2030,"$4,805.77 ",3KQ0A06UR21
+Umbrella,,Active,Rural,VA-Piedmont,5/10/2022,5/25/2026,$385.06 ,7N95QQ9CX88
+Renters,Low,Pending,,SC-Lowcountry,3/7/2021,2/18/2025,"$2,221.38 ",5YP9UD2TR26
+Farms,Low,Renewal,Suburban,VA-Piedmont,10/19/2019,2/1/2026,"$3,288.15 ",7T35KU5MA68
+Farms,High,Active,,MO-South,9/12/2021,12/27/2029,"$4,128.85 ",4WC9G68DE83
+Renters,Very High,Lapsed,,NC-Coastal,5/23/2019,12/23/2028,"$2,540.43 ",2W56AG7XK07
+Homeowners,High,Lapsed,Suburban,KS-Central,2/16/2024,10/2/2029,$991.25 ,8KP6KK6YP40
+Farms,Very High,Pending,Suburban,MO-South,2/24/2024,4/1/2030,"$1,382.80 ",8TJ6Q88AN07
+Homeowners,High,Cancelled,Remote,SC-Lowcountry,6/18/2021,7/13/2029,"$4,069.49 ",7WE6FD1YP07
+Homeowners,Low,Active,Suburban,NC-Coastal,2/11/2022,10/5/2025,"$2,722.62 ",1C03GE1QP03
+Commercial Property,Low,Active,Suburban,DE-East,4/1/2024,6/23/2028,"$3,536.82 ",1D55F02VQ46
+Umbrella,High,Renewal,Remote,MO-South,6/29/2021,10/3/2029,"$4,634.46 ",6A68NQ7RU19
+Commercial Property,Medium,Cancelled,Rural,KS-Central,3/11/2021,12/25/2029,$958.41 ,6A68MW5DG85
+Homeowners,Low,Renewal,Rural,PA-Central,12/14/2023,1/21/2027,"$4,875.32 ",8JV4TX4HP34
+Umbrella,Medium,Cancelled,Remote,VA-Piedmont,12/4/2019,6/23/2025,"$3,747.61 ",2QC0V66DD01
+,Low,Lapsed,Rural,SC-Lowcountry,3/8/2019,4/30/2028,"$4,967.69 ",3D22V38UP44
+Renters,Very High,Active,Suburban,NC-Coastal,9/13/2023,8/12/2029,$640.84 ,3K21EJ9VU93
+Commercial Property,Medium,Active,Suburban,MD-North,12/23/2021,6/15/2026,"$1,377.70 ",6AT8UR2YY55
+Homeowners,Very High,Cancelled,Urban,DE-East,11/25/2022,2/11/2027,"$1,858.16 ",9KJ3K95DW31
+Renters,High,Active,Urban,MO-South,5/31/2021,12/12/2029,"$4,712.73 ",5NP8EE2TD02
+Umbrella,Medium,Cancelled,Rural,NC-Coastal,11/1/2019,6/12/2029,"$4,522.29 ",3QA5WG3HN13
+Farms,Medium,Lapsed,Remote,SC-Lowcountry,5/17/2020,5/25/2027,"$2,807.28 ",5MF3TW9KT13
+Farms,,Active,Suburban,SC-Lowcountry,1/15/2021,9/8/2026,"$3,125.07 ",6UY9XU9HN70
+Homeowners,Low,Active,Rural,NC-Coastal,4/2/2019,8/30/2026,"$4,397.05 ",4K90M01RN62
+Farms,High,Lapsed,Suburban,KS-Central,8/10/2022,10/1/2029,"$1,370.89 ",8FK2GX8FG18
+Farms,High,Cancelled,Suburban,KS-Central,7/1/2021,8/14/2030,$658.94 ,1QK4NG7EM27
+Renters,Medium,Renewal,Suburban,MO-South,2/5/2021,12/12/2026,"$4,164.90 ",2H68EQ8JF13
+Renters,Low,Active,Rural,DE-East,2/23/2022,3/14/2030,"$4,358.19 ",2EU9J87EF54
+Umbrella,Very High,Cancelled,Rural,NC-Coastal,10/9/2024,7/29/2029,$993.83 ,8RX4P43TD34
+Umbrella,Very High,Renewal,Remote,PA-Central,1/5/2021,7/17/2028,"$4,152.32 ",8GK2QJ3RF04
+Commercial Property,High,Active,Rural,MD-North,2/4/2019,10/3/2028,$700.25 ,2UD4FD2FW09
+Homeowners,Very High,Cancelled,Suburban,NC-Coastal,4/25/2022,1/5/2030,"$3,299.55 ",7W77UR5EY28
+,Very High,Lapsed,Rural,SC-Lowcountry,11/24/2020,4/1/2025,"$1,117.79 ",8P04RY2QH77
+Commercial Property,Low,Active,Remote,KS-Central,7/2/2019,8/1/2027,$730.76 ,3XP7QQ1GG32
+Commercial Property,Very High,Active,Rural,MO-South,9/6/2021,7/4/2026,$347.16 ,8G32WH9XD70
+Commercial Property,High,Lapsed,Urban,KS-Central,10/2/2024,10/3/2028,"$4,742.25 ",3RM1KW0DW31
+Commercial Property,Medium,Lapsed,Rural,PA-Central,4/20/2019,6/7/2026,"$4,499.72 ",9GU4P99UH65
+Homeowners,Medium,Active,Rural,DE-East,11/11/2019,6/23/2029,$320.13 ,6DC3CQ7YD00
+Farms,Medium,Active,Urban,DE-East,1/26/2022,1/3/2030,"$3,966.49 ",5E93D62EY15
+Umbrella,High,Lapsed,Rural,KS-Central,3/31/2024,10/23/2028,"$1,623.15 ",7RK6MF6TU45
+Farms,Very High,Cancelled,Urban,KS-Central,12/28/2023,11/2/2028,"$4,476.12 ",6WT7X29XH44
+Farms,Low,Active,Remote,PA-Central,6/2/2019,3/13/2027,"$1,911.98 ",8X51QF7WW15
+Farms,Very High,Pending,,KS-Central,12/19/2023,11/18/2026,"$1,357.69 ",2AV1E18CC60
+Farms,Very High,Renewal,Remote,SC-Lowcountry,9/12/2023,10/16/2027,"$2,455.08 ",4D98FD5MT12
+Homeowners,Very High,Pending,Urban,VA-Piedmont,3/24/2021,11/23/2030,"$3,413.70 ",5GW5M86CA13
+Homeowners,Very High,Pending,Remote,MO-South,6/18/2022,9/20/2030,"$2,307.38 ",3RM6T77YT41
+Umbrella,Low,Active,Remote,PA-Central,11/1/2024,4/19/2028,"$4,630.55 ",4V65R75DG16
+Renters,Very High,Lapsed,Suburban,PA-Central,5/23/2022,8/10/2030,"$3,120.29 ",7PX3X39DN87
+Renters,Very High,Pending,,MD-North,3/5/2023,11/28/2025,"$4,548.24 ",9MX9U66VH76
+Commercial Property,,Active,Suburban,SC-Lowcountry,3/17/2024,10/15/2027,"$4,303.93 ",4DG9RA2PH01
+Commercial Property,Low,Cancelled,Urban,MO-South,9/29/2021,12/26/2028,$874.40 ,2K81VY2VC06
+Commercial Property,High,Renewal,Remote,KS-Central,1/30/2019,11/17/2026,"$3,550.51 ",5F94XY0DJ91
+Renters,High,Renewal,Rural,PA-Central,6/28/2020,4/24/2025,"$4,242.96 ",8D36N59CQ00
+Umbrella,Very High,Lapsed,Remote,MD-North,11/23/2019,7/13/2028,"$2,224.70 ",2JN4WN9VK44
+Homeowners,High,Lapsed,Rural,NC-Coastal,11/14/2020,11/1/2029,"$2,009.32 ",8VW9K54XQ92
+Homeowners,Low,Pending,Remote,NC-Coastal,4/16/2023,12/10/2030,"$3,834.12 ",5GQ8A13GH43
+Renters,Low,Renewal,Rural,NC-Coastal,12/31/2023,7/10/2026,"$2,589.42 ",3F79YF1YM07
+Homeowners,Very High,Cancelled,Rural,NC-Coastal,12/9/2023,5/31/2029,"$1,899.05 ",4TD0QK8YF40
+Homeowners,Low,Cancelled,Remote,VA-Piedmont,7/22/2020,4/25/2028,"$1,753.14 ",7V48PW9UP86
+Commercial Property,Very High,Lapsed,Remote,MO-South,3/5/2021,12/11/2026,"$3,825.08 ",1DR3HX8GX94
+Umbrella,Low,Renewal,Urban,MD-North,10/3/2024,12/6/2028,"$1,823.23 ",2YH9U09WA99
+Commercial Property,High,Renewal,Urban,PA-Central,9/13/2022,4/17/2029,"$1,305.64 ",5EJ4RT4AU60
+Commercial Property,Very High,Renewal,Remote,MO-South,10/13/2022,1/19/2027,"$4,016.54 ",9E01AA9CU36
+Umbrella,Very High,Renewal,Urban,DE-East,9/5/2022,6/21/2028,"$2,236.49 ",7PV5J63GU68
+Umbrella,Very High,Active,Urban,VA-Piedmont,10/1/2020,12/1/2025,"$3,724.76 ",1P00KP0GV62
+Renters,Low,Renewal,Urban,MO-South,8/28/2020,4/17/2028,"$2,987.27 ",2E14H12RE32
+Homeowners,,Cancelled,Rural,MO-South,9/21/2022,1/9/2027,"$2,266.17 ",5FH4R04CR35
+Farms,Low,Renewal,Suburban,MO-South,12/13/2022,5/28/2026,"$4,744.10 ",5C25K72NM32
+Homeowners,Very High,Pending,Urban,SC-Lowcountry,10/25/2021,3/25/2030,$300.65 ,2DN8VM5AG84
+Farms,Very High,Renewal,Urban,PA-Central,3/25/2022,11/4/2027,"$4,302.70 ",5F41C72YF44
+Farms,Low,Active,Suburban,NC-Coastal,3/31/2022,5/22/2028,"$2,027.81 ",9YE9DN6GR60
+Umbrella,High,Cancelled,Remote,MO-South,9/28/2022,10/25/2028,"$4,310.37 ",7AG8M43AJ15
+Commercial Property,Medium,Lapsed,Suburban,MO-South,11/10/2019,7/16/2027,"$2,854.53 ",6Q71E42CR12
+,Low,Lapsed,Rural,MO-South,11/20/2019,5/30/2026,"$4,367.05 ",1KU2J42PD74
+Commercial Property,Low,Cancelled,,DE-East,10/6/2019,1/4/2026,"$4,465.07 ",2P68FU0HV45
+Renters,High,Cancelled,Suburban,NC-Coastal,8/5/2019,8/1/2025,"$4,129.47 ",1C95NJ7DX88
+Homeowners,Low,Lapsed,Rural,SC-Lowcountry,3/7/2022,10/17/2026,"$3,673.27 ",5K92KY2RQ12
+Homeowners,Medium,Lapsed,Rural,KS-Central,8/13/2019,1/4/2029,"$2,586.64 ",5WY3GU6FF56
+Homeowners,Low,Renewal,Rural,KS-Central,7/4/2021,3/4/2026,"$4,968.81 ",4PJ4X47GC48
+Umbrella,Very High,Active,Rural,MO-South,10/9/2023,12/21/2030,"$2,677.86 ",8GH7TN6AK91
+Homeowners,Very High,Pending,Remote,DE-East,4/14/2023,11/27/2029,$611.06 ,8MW0E72CA07
+Homeowners,Low,Renewal,Urban,KS-Central,5/2/2024,9/29/2028,"$2,041.60 ",3RD0UE2HK01
+Renters,Very High,Cancelled,Remote,MO-South,5/26/2023,2/22/2028,"$3,343.27 ",2H56F06YY17
+Commercial Property,Medium,Pending,Suburban,PA-Central,6/13/2022,3/26/2029,"$4,473.57 ",1DX4V23RW90
+Umbrella,High,Renewal,Suburban,DE-East,3/18/2019,12/20/2030,"$4,308.59 ",9CJ6AF5QK88
+Homeowners,Medium,Cancelled,Suburban,VA-Piedmont,7/18/2022,12/14/2028,"$2,648.43 ",1AE6YG8CR34
+Homeowners,High,Pending,Urban,DE-East,11/19/2020,3/6/2028,"$4,511.37 ",3KR9DF1RY21
+Commercial Property,High,Active,Rural,SC-Lowcountry,11/4/2021,11/4/2029,"$4,204.52 ",6HQ9Y06DH63
+Farms,Low,Lapsed,Urban,KS-Central,9/6/2021,10/21/2030,"$3,295.96 ",7FM6Q16KP43
+Commercial Property,Medium,Renewal,Remote,SC-Lowcountry,8/5/2023,6/21/2027,"$2,390.81 ",6W00XY1MT78
+Umbrella,Low,Cancelled,Remote,KS-Central,7/20/2024,6/16/2028,$369.11 ,3XU6QJ2NH99
+Commercial Property,Medium,Lapsed,Rural,SC-Lowcountry,2/10/2022,2/11/2029,"$3,554.93 ",6RM0V81WA02
+Commercial Property,Medium,Active,,SC-Lowcountry,6/26/2024,4/13/2027,"$3,442.63 ",3AD0D68FA41
+Renters,Low,Active,Urban,VA-Piedmont,6/4/2019,10/19/2027,"$2,966.01 ",5N94U10HE01
+Farms,High,Pending,Remote,SC-Lowcountry,2/27/2021,5/2/2030,"$1,650.32 ",3Y55C65UA28
+Homeowners,High,Cancelled,Urban,MO-South,7/15/2024,7/27/2026,"$3,003.39 ",2J20F58WC20
+Farms,Very High,Renewal,Rural,VA-Piedmont,10/10/2023,1/8/2028,"$3,149.59 ",2Y55H53YD90
+Commercial Property,Low,Renewal,Rural,PA-Central,5/15/2023,2/14/2028,"$4,686.42 ",7EK4WJ4TF90
+Renters,Low,Active,Rural,MD-North,3/28/2021,11/29/2027,"$2,055.63 ",7X90ET4KV79
+Umbrella,Medium,Renewal,Suburban,DE-East,3/12/2019,4/14/2026,"$2,471.59 ",1M52MA8YD60
+Renters,Medium,Pending,Rural,NC-Coastal,6/4/2021,3/18/2030,"$3,438.33 ",1W72NJ2AF18
+Homeowners,High,Renewal,Rural,PA-Central,1/27/2023,4/3/2030,"$2,596.14 ",9FM7YK5JW27
+Renters,High,Pending,Rural,VA-Piedmont,3/23/2022,4/15/2027,"$2,461.57 ",7NC8XD8QQ96
+Homeowners,High,Active,Remote,NC-Coastal,2/3/2024,5/1/2026,"$3,720.14 ",2FY2MN9XT11
+Homeowners,Medium,Pending,Remote,NC-Coastal,10/12/2020,3/24/2028,$583.95 ,9TV3G24FE62
+Homeowners,Very High,Renewal,Rural,VA-Piedmont,8/24/2019,7/26/2027,"$1,771.53 ",4MA0T01RC95
+,Very High,Renewal,Remote,MO-South,10/28/2020,2/13/2026,"$4,976.84 ",9GA3A07QP03
+Umbrella,Low,Cancelled,Suburban,NC-Coastal,2/17/2022,5/27/2025,$315.57 ,8GA3Y63ME06
+Commercial Property,Medium,Lapsed,Urban,KS-Central,2/16/2020,8/16/2028,"$1,746.72 ",7W26YH8UW13
+Umbrella,,Pending,Suburban,DE-East,7/12/2023,4/13/2028,$875.04 ,8AW3Y75VJ72
+Renters,Low,Pending,Urban,MD-North,11/24/2023,2/7/2029,"$2,055.88 ",9W11TF4DY86
+Commercial Property,High,Renewal,Rural,DE-East,6/12/2023,3/1/2026,"$4,161.91 ",3HH6TD4FH64
+Umbrella,Very High,Renewal,Urban,VA-Piedmont,11/5/2022,6/26/2027,"$2,900.69 ",2R49WY4FN40
+Homeowners,Medium,Lapsed,Rural,VA-Piedmont,10/25/2021,3/28/2026,"$2,119.22 ",1CC1QF3GV20
+Renters,Very High,Cancelled,Urban,SC-Lowcountry,10/6/2022,8/19/2029,"$4,603.83 ",4XV9UW0WM10
+Renters,Very High,Lapsed,Suburban,MO-South,7/26/2022,5/17/2030,"$2,222.79 ",3U99Q65RW37
+Renters,Very High,Pending,Urban,DE-East,8/26/2022,12/13/2026,$844.54 ,7P80UN8NQ18
+Homeowners,Very High,Cancelled,Remote,DE-East,6/3/2023,7/10/2026,"$2,781.50 ",2NC5HU5KD83
+Homeowners,Medium,Pending,Remote,NC-Coastal,6/10/2024,3/5/2026,"$2,344.37 ",3CG1N98YC42
+Umbrella,Very High,Lapsed,Suburban,DE-East,2/22/2019,7/17/2029,"$1,211.40 ",3E64RD2XK95
+Commercial Property,,Renewal,Rural,MD-North,3/2/2020,5/1/2027,"$3,738.12 ",8XX7VX1XJ82
+Homeowners,Very High,Pending,Urban,MD-North,11/27/2024,8/29/2030,"$4,652.56 ",2GC0VT8GM24
+Commercial Property,Medium,Active,Suburban,MO-South,5/6/2022,11/16/2027,"$1,418.98 ",1D94HG9AQ41
+Commercial Property,,Active,Rural,MO-South,5/26/2024,7/28/2025,"$3,314.50 ",6NP4Y04CM85
+Commercial Property,Very High,Active,Remote,DE-East,8/2/2021,2/13/2030,"$3,076.22 ",8FU0NW0NV33
+Commercial Property,Medium,Lapsed,Remote,VA-Piedmont,12/11/2021,3/19/2029,"$4,953.06 ",8N99AW9DR64
+Homeowners,Very High,Renewal,Remote,NC-Coastal,3/2/2019,10/3/2030,"$1,403.53 ",7Y86JT5GY56
+Renters,Low,Pending,Urban,SC-Lowcountry,1/28/2019,4/27/2026,"$4,815.24 ",9QQ2U58DJ03
+Farms,Low,Active,Urban,DE-East,7/21/2020,4/3/2029,$428.41 ,1D93GH8TG24
+Umbrella,Very High,Lapsed,Suburban,NC-Coastal,3/27/2022,4/18/2027,"$4,380.54 ",7U32JT8DP87
+Renters,,Renewal,Suburban,MD-North,10/25/2024,5/14/2027,"$2,150.43 ",7XT3WN6VH74
+Homeowners,High,Pending,Urban,DE-East,5/25/2021,10/10/2027,"$4,288.10 ",8P00JA0DJ52
+Umbrella,Very High,Cancelled,Remote,NC-Coastal,1/20/2021,3/21/2030,"$2,805.67 ",2U73AD1RU61
+Farms,High,Lapsed,Urban,SC-Lowcountry,6/13/2020,10/19/2026,$750.85 ,3XD9MJ4KD58
+Homeowners,Medium,Lapsed,,VA-Piedmont,12/17/2024,6/6/2027,"$4,931.48 ",7EX4N18EH78
+Farms,Medium,Pending,Suburban,VA-Piedmont,7/31/2021,4/10/2029,"$2,316.94 ",4HX4PP0XW15
+Farms,Medium,Renewal,Rural,VA-Piedmont,5/29/2021,1/27/2027,"$3,063.83 ",7MM0XE9JW90
+Homeowners,Low,Lapsed,Remote,SC-Lowcountry,1/10/2019,3/26/2027,"$2,548.06 ",7JY7HV8AQ86
+Renters,Low,Cancelled,Rural,NC-Coastal,7/12/2020,1/8/2029,$470.36 ,6A18T08EX30
+Farms,Medium,Lapsed,Rural,PA-Central,10/22/2019,8/28/2027,"$3,675.10 ",8X07JR7QW46
+Farms,Low,Active,Suburban,PA-Central,4/4/2024,11/2/2030,$393.24 ,6PX7RP9WW61
+Renters,High,Renewal,,NC-Coastal,5/8/2021,2/21/2027,"$1,365.19 ",1KY6GP8AK28
+Umbrella,Medium,Lapsed,Urban,NC-Coastal,10/10/2023,1/30/2028,$946.88 ,7DV7YR1DY07
+Umbrella,Very High,Pending,Remote,KS-Central,11/30/2021,8/29/2026,"$1,480.57 ",9HU5WC8MG84
+Farms,Low,Cancelled,Remote,PA-Central,12/26/2019,12/3/2027,"$2,350.72 ",8P90YT4DC88
+Renters,Low,Active,Urban,NC-Coastal,1/7/2024,12/20/2027,"$4,445.16 ",6X86Q24KC96
+Farms,High,Renewal,,NC-Coastal,8/6/2024,10/10/2028,"$2,145.11 ",2PU0CM2PY39
+Homeowners,Very High,Pending,Remote,MD-North,2/6/2019,4/21/2026,"$4,329.68 ",5FN7MT5NE37
+Commercial Property,High,Active,Urban,NC-Coastal,9/13/2022,2/22/2025,"$1,251.35 ",9AK3DW0MU59
+Commercial Property,Medium,Active,Rural,PA-Central,10/25/2020,12/23/2025,"$3,550.44 ",5YP2T65TP90
+Renters,High,Renewal,Remote,KS-Central,4/11/2022,12/17/2029,$503.02 ,8WC9NF6YY61
+Homeowners,Low,Cancelled,Urban,NC-Coastal,8/31/2024,4/7/2029,"$3,616.69 ",4Q31F12GM71
+Renters,Medium,Pending,Remote,NC-Coastal,7/11/2019,2/22/2025,"$4,914.78 ",8MJ9F61HP90
+Farms,Medium,Pending,Suburban,MO-South,4/16/2023,1/21/2028,"$3,725.57 ",1D91E34VX65
+Commercial Property,High,Pending,Rural,KS-Central,7/8/2019,2/16/2025,"$4,605.23 ",4E55Y85EG42
+Homeowners,Low,Pending,Rural,NC-Coastal,11/29/2021,10/20/2029,"$4,102.37 ",2W62TG3VA32
+Commercial Property,High,Cancelled,Suburban,MD-North,7/18/2024,11/4/2026,"$4,032.94 ",8UV6VV5KV46
+Farms,Low,Lapsed,Remote,SC-Lowcountry,2/6/2024,12/17/2026,"$3,963.71 ",2G35TV8EU59
+Renters,Low,Lapsed,Urban,MO-South,5/13/2019,10/24/2030,"$4,987.69 ",3KT2GC0KX38
+Commercial Property,Very High,Renewal,Remote,SC-Lowcountry,8/5/2024,9/10/2027,"$4,513.44 ",6TP4GT2CY55
+Renters,High,Lapsed,Rural,NC-Coastal,8/6/2019,2/19/2030,"$3,324.78 ",6WR1U24YN94
+Farms,Very High,Pending,Urban,KS-Central,6/15/2019,2/16/2026,"$1,948.15 ",9EX1YJ2FR46
+Homeowners,Medium,Lapsed,Remote,PA-Central,4/9/2022,4/22/2027,"$1,607.48 ",9P88HA0AU88
+Renters,Very High,Lapsed,Urban,NC-Coastal,12/9/2021,4/15/2029,"$2,274.72 ",2H92EY9TG86
+Homeowners,High,Lapsed,Suburban,NC-Coastal,5/17/2021,8/29/2027,"$1,562.15 ",2AX5M99YP90
+,Very High,Renewal,Remote,VA-Piedmont,7/31/2024,1/8/2025,"$3,411.63 ",9EP4P00DW10
+Commercial Property,Very High,Cancelled,Urban,SC-Lowcountry,10/18/2021,5/17/2028,"$2,380.52 ",2KV2WG6XJ34
+Umbrella,Medium,Active,Urban,SC-Lowcountry,7/14/2019,4/3/2030,"$4,566.07 ",7EV6AD8NU43
+Farms,Very High,Active,Rural,NC-Coastal,4/10/2022,11/21/2027,$849.92 ,3VM1HF4JA14
+Farms,High,Lapsed,Suburban,VA-Piedmont,1/1/2020,7/16/2030,"$3,222.53 ",9UT0E03PP20
+Homeowners,High,Pending,Suburban,DE-East,8/31/2020,10/30/2027,"$4,518.34 ",2N21YD0AX35
+Homeowners,Medium,Lapsed,Rural,NC-Coastal,5/7/2020,6/25/2028,"$4,530.95 ",3X50NG4VK87
+Renters,Medium,Renewal,Suburban,NC-Coastal,12/15/2023,12/12/2025,$426.78 ,6MA0QU5VG48
+Farms,Low,Active,Remote,VA-Piedmont,9/3/2024,10/16/2030,"$1,885.14 ",2WD0H99GC24
+Homeowners,Low,Lapsed,Rural,NC-Coastal,12/30/2020,11/12/2025,"$3,402.35 ",2Y70MF3TA26
+Homeowners,High,Pending,Remote,NC-Coastal,7/10/2023,1/13/2028,"$2,242.65 ",9VE0QU6KC77
+Farms,Low,Renewal,Remote,NC-Coastal,1/4/2021,10/10/2025,"$1,716.81 ",2VE7V78DR05
+Renters,Low,Pending,Remote,KS-Central,10/27/2024,10/8/2025,"$4,871.02 ",6P07FN2NQ13
+,High,Cancelled,Suburban,KS-Central,7/15/2023,12/29/2030,"$4,271.54 ",4H54Q66RF08
+Renters,High,Lapsed,Rural,VA-Piedmont,11/10/2023,9/8/2025,"$4,418.59 ",9PK0PF2VT64
+Commercial Property,Medium,Renewal,Remote,NC-Coastal,12/25/2024,1/13/2026,"$2,959.83 ",8AM3YV3GT14
+Homeowners,Medium,Lapsed,,MD-North,2/18/2019,2/13/2030,$489.90 ,7K17PV9WU87
+Commercial Property,Medium,Renewal,Suburban,DE-East,1/30/2020,3/31/2027,"$3,682.94 ",3KN6A24DP66
+Farms,Very High,Cancelled,Suburban,PA-Central,7/26/2020,11/14/2027,"$2,154.89 ",5XH7RR1AW93
+Umbrella,Medium,Active,Suburban,DE-East,11/24/2019,2/13/2028,"$4,111.90 ",4XA5QU2AV02
+Farms,Very High,Pending,Rural,VA-Piedmont,2/2/2020,5/27/2027,"$4,558.63 ",5WP9N55KH84
+Homeowners,Low,Active,,KS-Central,9/8/2019,12/8/2030,"$2,062.79 ",1KU7GC0HV98
+Farms,High,Lapsed,Rural,KS-Central,10/31/2024,1/15/2029,"$2,642.12 ",6CR9XW4EN70
+Farms,Low,Lapsed,Suburban,MD-North,11/11/2019,5/1/2029,$401.74 ,8GM0XA2FG87
+Homeowners,Medium,Cancelled,Urban,NC-Coastal,4/15/2019,9/19/2026,"$1,843.72 ",8MT8F25QQ47
+Homeowners,Very High,Renewal,Remote,SC-Lowcountry,5/26/2021,11/17/2029,"$3,415.85 ",8XM8ET0CX03
+Umbrella,,Cancelled,Suburban,SC-Lowcountry,1/1/2021,12/5/2030,"$2,471.44 ",2JW5TE4YD08
+Commercial Property,Low,Cancelled,Suburban,VA-Piedmont,3/30/2023,11/30/2030,"$2,079.29 ",7W70UR4RT85
+Farms,Low,Renewal,Urban,KS-Central,6/26/2023,10/28/2028,"$4,541.94 ",7V31JA2NE52
+Homeowners,,Active,Urban,MD-North,1/14/2022,12/12/2025,"$4,135.39 ",9A85CW8PW07
+Renters,Low,Lapsed,Rural,DE-East,9/18/2021,7/20/2025,"$4,210.81 ",5EJ5KE6QT82
+Commercial Property,Medium,Lapsed,Suburban,NC-Coastal,3/26/2023,4/23/2026,"$2,289.05 ",6PK7JD9AD01
+Commercial Property,Medium,Active,Remote,KS-Central,7/12/2022,12/26/2029,"$3,687.75 ",2A05GM7KD43
+,Medium,Pending,Rural,KS-Central,4/7/2023,11/7/2027,$424.30 ,2CP0E24DQ21
+Renters,Very High,Active,Rural,MD-North,12/4/2023,3/16/2030,$878.70 ,8TJ1PW9JG85
+Umbrella,Very High,Active,Urban,MO-South,10/22/2019,6/11/2027,"$4,102.35 ",8U91VH3XF39
+Homeowners,,Active,Suburban,SC-Lowcountry,7/27/2019,8/4/2026,"$2,163.46 ",7FX0CN5CY70
+Commercial Property,Very High,Cancelled,Suburban,MO-South,12/4/2023,10/15/2030,"$4,845.04 ",7HK0V93PJ78
+Farms,Very High,Renewal,Remote,NC-Coastal,2/5/2022,3/28/2030,"$4,584.60 ",3J23YT1UX97
+Renters,Very High,Lapsed,Remote,DE-East,9/27/2020,5/20/2025,"$2,559.82 ",3YU8WH9VV32
+Umbrella,Very High,Active,Rural,DE-East,5/20/2024,6/23/2029,"$1,845.99 ",9YR3AC8JU60
+Umbrella,Low,Renewal,Suburban,MO-South,9/16/2022,4/27/2027,"$4,168.41 ",6Q01W89EX24
+Farms,,Pending,Urban,MO-South,9/27/2021,1/22/2025,"$4,033.76 ",7H03VX3TW32
+Renters,Very High,Cancelled,Rural,PA-Central,10/28/2021,7/15/2030,"$1,227.71 ",8J70X39NU73
+Farms,Low,Cancelled,Suburban,DE-East,4/29/2021,1/17/2029,"$2,398.99 ",7XJ0N63PD04
+Homeowners,Low,Pending,Remote,SC-Lowcountry,11/19/2021,8/23/2026,"$4,385.97 ",1T00WG7KD68
+Umbrella,Low,Pending,Remote,KS-Central,4/11/2023,6/17/2027,"$3,555.98 ",6C50T68PJ51
+Farms,Medium,Cancelled,Urban,NC-Coastal,9/22/2023,10/5/2030,"$1,375.32 ",1TA3GM2MT60
+Umbrella,Very High,Pending,Remote,PA-Central,2/10/2022,6/22/2029,"$1,330.09 ",9AA8N16WC08
+Commercial Property,Very High,Pending,Remote,VA-Piedmont,9/29/2020,5/4/2030,"$4,983.82 ",3WN2GG7GH99
+Farms,Medium,Cancelled,Rural,SC-Lowcountry,5/14/2020,6/22/2030,"$4,304.57 ",6QU8K85WX71
+Renters,High,Active,Urban,VA-Piedmont,5/20/2020,1/31/2026,"$2,003.49 ",8XJ6YN3NH24
+Farms,High,Renewal,Rural,DE-East,7/5/2024,9/16/2029,"$2,011.77 ",3CF7CA2YX46
+Homeowners,Very High,Lapsed,Rural,SC-Lowcountry,10/12/2022,10/1/2027,"$4,163.10 ",6TU6PD0WY75
+Homeowners,Low,Renewal,Rural,VA-Piedmont,11/22/2023,6/22/2030,"$2,018.73 ",7M98M27VE26
+Renters,High,Lapsed,Suburban,MO-South,11/13/2022,10/26/2030,"$1,565.60 ",8MT8FX5UU38
+Homeowners,High,Pending,Remote,VA-Piedmont,6/9/2021,4/2/2030,"$2,608.54 ",6RD1CE2CQ94
+Homeowners,High,Active,Remote,KS-Central,12/29/2024,5/9/2029,$462.33 ,3RW8TM3UF47
+Renters,Very High,Lapsed,Suburban,KS-Central,1/26/2020,1/30/2029,"$1,443.23 ",8U01VU3VF34
+Farms,Low,Pending,Suburban,VA-Piedmont,1/2/2020,6/15/2029,"$3,298.37 ",6GA1HQ6AQ42
+Renters,Low,Cancelled,Remote,DE-East,7/23/2022,6/27/2030,"$3,043.43 ",5AW0KM3AR40
+Commercial Property,High,Cancelled,Remote,PA-Central,9/12/2021,1/31/2026,"$3,923.38 ",7YN8R48HT16
+Commercial Property,Medium,Cancelled,Rural,VA-Piedmont,6/24/2020,9/6/2025,"$1,095.56 ",9VK0RG4PA36
+,Medium,Pending,Remote,DE-East,8/8/2022,8/10/2029,"$3,707.73 ",8UX1R86GE50
+Homeowners,Very High,Cancelled,Suburban,VA-Piedmont,2/2/2021,9/29/2028,"$2,544.66 ",9A73XJ4YR84
+Umbrella,High,Active,Remote,NC-Coastal,10/11/2022,11/8/2028,"$4,434.68 ",8KN9WM2GC61
+Renters,High,Lapsed,Remote,SC-Lowcountry,8/13/2023,5/22/2029,$410.47 ,5CC7RT7CP95
+Commercial Property,Low,Lapsed,Suburban,VA-Piedmont,12/4/2019,3/21/2028,"$1,096.85 ",3QC1MF2UG30
+Renters,,Renewal,Remote,MD-North,8/9/2020,7/18/2028,"$2,688.74 ",3WY2ER6XE42
+Farms,Very High,Pending,Urban,NC-Coastal,5/18/2020,5/15/2027,"$4,132.09 ",1Y54VC8EY55
+Renters,Low,Renewal,Suburban,MO-South,1/26/2019,8/27/2025,"$2,057.31 ",6RC9WR3XW83
+Farms,Very High,Active,Rural,NC-Coastal,6/2/2019,7/31/2026,$934.06 ,5NK3RW9RX14
+Umbrella,High,Lapsed,Remote,KS-Central,10/25/2022,12/28/2029,"$3,871.33 ",3YK3MK3DH97
+Renters,Very High,Pending,,MO-South,4/7/2021,6/13/2030,"$4,801.22 ",9C59ND4JG01
+Commercial Property,,Pending,Remote,MO-South,12/26/2021,3/15/2026,"$2,601.97 ",1DA2ER7UM65
+Commercial Property,Very High,Active,Rural,KS-Central,4/18/2024,12/17/2030,"$1,966.74 ",6Y90QU4FU94
+Homeowners,Very High,Pending,Suburban,SC-Lowcountry,6/15/2019,8/25/2030,"$4,500.53 ",1Q26GQ9QT34
+Farms,Low,Pending,Urban,MO-South,1/18/2019,1/19/2026,"$1,956.54 ",7NQ4KT8PC01
+Farms,High,Pending,Urban,KS-Central,12/17/2022,10/19/2026,"$4,404.21 ",4RG0DC8FG55
+Homeowners,High,Active,Remote,NC-Coastal,5/24/2019,5/30/2028,"$2,960.90 ",9XY2FK5RJ15
+Farms,Medium,Active,Remote,NC-Coastal,3/6/2024,4/25/2026,"$2,355.57 ",6AU3V97DN03
+Farms,Medium,Pending,Rural,NC-Coastal,6/30/2020,9/1/2029,"$1,374.73 ",5CF8WR5YX77
+Umbrella,Medium,Active,Suburban,MD-North,11/27/2022,9/11/2026,"$3,096.83 ",1JC1JX7MA11
+Renters,Very High,Pending,Remote,SC-Lowcountry,4/30/2020,6/14/2030,"$4,943.90 ",9EY2P70FN57
+Homeowners,Medium,Lapsed,Suburban,NC-Coastal,9/5/2020,1/14/2025,"$1,338.93 ",2W16GN0JA43
+Homeowners,Low,Cancelled,Suburban,DE-East,7/23/2024,12/23/2029,"$1,922.10 ",3DV4GC5TJ96
+Renters,Low,Pending,Suburban,DE-East,12/29/2020,6/11/2026,"$1,705.69 ",6N23CT5YX62
+Commercial Property,Low,Active,Remote,VA-Piedmont,7/3/2023,4/12/2030,"$4,830.92 ",3VN4E37MV15
+Farms,Medium,Lapsed,Rural,PA-Central,9/11/2021,6/2/2030,"$4,628.42 ",3QD0TH1FP59
+Umbrella,High,Lapsed,Urban,SC-Lowcountry,12/29/2023,10/24/2025,$487.10 ,1FU5XA4KN40
+Homeowners,Low,Pending,Suburban,NC-Coastal,9/19/2024,10/31/2028,"$1,426.33 ",8ME6MJ4XC61
+Homeowners,Very High,Cancelled,Rural,PA-Central,7/27/2019,6/18/2028,"$4,300.47 ",5NX0TV4VA83
+Renters,High,Lapsed,Remote,VA-Piedmont,3/7/2020,7/28/2025,"$2,196.87 ",8ED3F03KH67
+Renters,High,Renewal,Urban,PA-Central,9/9/2020,8/6/2027,"$4,997.57 ",4DM9HK8VF19
+Renters,Medium,Active,Rural,KS-Central,10/11/2022,10/17/2027,"$1,186.14 ",3KH6KK5TK53
+Commercial Property,Medium,Active,Remote,MD-North,6/6/2020,1/31/2027,"$1,631.01 ",9NP8HC8DT37
+Homeowners,Low,Active,Suburban,MD-North,12/18/2020,3/26/2025,"$3,576.53 ",2XW7NT9DN32
+Umbrella,Very High,Lapsed,Rural,VA-Piedmont,12/10/2022,1/17/2027,"$1,602.83 ",2XX6JG4KM78
+Homeowners,Low,Pending,Suburban,MO-South,7/13/2020,4/18/2028,"$1,180.91 ",8XA0V60EV62
+Renters,Medium,Lapsed,,PA-Central,6/11/2021,11/9/2030,"$2,034.75 ",8U00XG7GH67
+Renters,Very High,Lapsed,Remote,KS-Central,2/3/2020,10/28/2027,"$3,242.32 ",8YK2DA2YT05
+Homeowners,Medium,Lapsed,Remote,DE-East,6/8/2024,10/9/2025,"$1,938.62 ",8UW5NN8AF89
+Homeowners,Very High,Active,Urban,PA-Central,5/24/2022,1/28/2025,"$1,869.23 ",2WQ8KD3YD19
+Commercial Property,Medium,Renewal,Remote,DE-East,12/26/2021,4/13/2025,"$2,021.38 ",6AP1HR3CD01
+Farms,Very High,Cancelled,Rural,MO-South,5/19/2022,6/22/2025,"$3,159.10 ",5GN3JE2GJ78
+Commercial Property,Very High,Pending,Suburban,NC-Coastal,1/24/2019,8/13/2026,$672.76 ,1FU7M00WU06
+Commercial Property,Very High,Renewal,Urban,DE-East,6/30/2023,11/14/2025,"$2,432.70 ",5KN8XF1PW86
+Umbrella,Low,Pending,Rural,SC-Lowcountry,10/28/2020,12/7/2027,"$2,951.49 ",2Q51W42VG76
+Homeowners,Low,Renewal,Urban,KS-Central,2/26/2020,3/11/2028,"$2,988.57 ",5MM9W08TP12
+Renters,Medium,Cancelled,Suburban,SC-Lowcountry,3/6/2020,3/19/2030,"$1,244.37 ",4U20W73WK84
+Umbrella,Medium,Cancelled,Remote,MO-South,6/9/2024,11/23/2025,"$1,123.40 ",6D05PD6EH53
+Umbrella,,Renewal,Suburban,NC-Coastal,2/13/2021,11/1/2027,"$2,853.22 ",5X41GA7DP57
+Farms,Medium,Cancelled,Remote,DE-East,9/17/2019,9/21/2026,$579.39 ,5E89KM1UF43
+Commercial Property,Medium,Active,Remote,KS-Central,5/12/2020,6/10/2025,"$1,527.13 ",3QU3EA0EM04
+,Medium,Renewal,Remote,PA-Central,5/2/2024,1/25/2028,$355.42 ,4EC1WA9MD31
+Renters,Medium,Active,Remote,SC-Lowcountry,5/16/2020,12/16/2025,"$2,088.45 ",1EJ2VM8VD47
+Homeowners,Low,Renewal,Rural,SC-Lowcountry,10/29/2019,9/11/2027,$964.16 ,1D64Y35FW92
+Commercial Property,Medium,Renewal,Urban,SC-Lowcountry,10/15/2020,3/21/2026,"$2,478.12 ",4R36A21VX22
+Commercial Property,Low,Lapsed,,MO-South,7/3/2019,9/9/2029,"$1,280.68 ",5CA7J92JM17
+Commercial Property,High,Pending,Rural,NC-Coastal,10/5/2022,11/8/2025,$448.84 ,6AJ4MX6TM94
+Farms,Low,Active,Rural,KS-Central,6/11/2023,9/14/2026,$665.03 ,6VN7AM6QX31
+Commercial Property,Medium,Renewal,,DE-East,2/1/2024,4/26/2025,$698.10 ,3GG5V65XQ00
+Umbrella,High,Pending,Rural,MD-North,11/19/2020,12/25/2027,"$4,968.23 ",1UV8JE1KM56
+Commercial Property,High,Renewal,Rural,DE-East,4/16/2020,10/26/2030,"$3,252.61 ",8FJ6UJ8MA17
+Renters,Very High,Lapsed,Urban,MO-South,4/14/2024,5/22/2030,"$2,232.74 ",8F56E42AD55
+Umbrella,Low,Cancelled,Remote,KS-Central,5/3/2024,10/27/2026,"$2,830.36 ",1TJ3E53FJ21
+Homeowners,Low,Lapsed,Urban,KS-Central,12/4/2023,8/3/2027,$972.95 ,7EM5FF4NE48
+Farms,Medium,Cancelled,Rural,MD-North,4/7/2021,1/22/2026,"$2,169.17 ",9Y75U11DJ68
+Renters,Medium,Renewal,Rural,SC-Lowcountry,8/10/2023,1/21/2027,"$2,557.65 ",6W94C66CW12
+Homeowners,Medium,Pending,Suburban,SC-Lowcountry,1/17/2024,3/25/2026,"$2,281.21 ",6DF3YH8EQ92
+Farms,Medium,Pending,Suburban,KS-Central,9/9/2023,8/29/2028,"$1,449.72 ",9H08YH0RQ64
+Renters,Low,Cancelled,Urban,PA-Central,7/24/2022,1/20/2026,$674.06 ,7EF6UM7JY12
+Homeowners,Medium,Active,Remote,PA-Central,10/17/2019,1/19/2027,"$2,800.63 ",1AX0K93XY85
+Umbrella,Low,Pending,Rural,SC-Lowcountry,6/30/2023,3/7/2026,$610.94 ,2X96U60FP56
+Farms,High,Lapsed,Suburban,MD-North,6/7/2023,3/26/2027,"$3,920.40 ",5GF4GM7JP70
+Farms,,Renewal,Suburban,DE-East,3/2/2022,8/21/2028,"$1,999.72 ",3W98XR8TM68
+Homeowners,Very High,Active,Suburban,SC-Lowcountry,10/21/2022,2/5/2030,$717.00 ,3GQ7JY0EG51
+Commercial Property,Low,Cancelled,Urban,NC-Coastal,12/31/2023,12/23/2027,"$2,857.21 ",6VP5AP9GX42
+Homeowners,Very High,Cancelled,Suburban,VA-Piedmont,10/21/2024,4/12/2028,"$2,984.30 ",4J53HN5PX20
+Farms,High,Lapsed,Urban,NC-Coastal,1/6/2020,5/29/2027,"$1,148.90 ",8VW8NQ6VQ17
+Farms,High,Cancelled,Urban,PA-Central,6/21/2022,3/4/2025,"$4,751.72 ",7GG7QW0PQ98
+Umbrella,Low,Pending,Suburban,NC-Coastal,2/11/2021,1/17/2029,"$2,077.43 ",1VE5FG9HF98
+Umbrella,High,Pending,Suburban,VA-Piedmont,9/4/2020,1/21/2027,$824.58 ,2QP9UM9CR76
+Umbrella,Low,Renewal,Remote,MD-North,1/4/2022,11/12/2030,$735.62 ,3R22WK9TX16
+Commercial Property,Low,Active,Rural,NC-Coastal,1/12/2019,4/25/2029,"$4,531.39 ",8V71V38TA45
+Farms,,Lapsed,Remote,PA-Central,1/6/2019,12/20/2027,"$1,532.74 ",2XN4JY2GY02
+Renters,Low,Pending,Suburban,VA-Piedmont,4/12/2023,8/1/2030,"$2,408.01 ",7GJ8CE2UR29
+Renters,Low,Lapsed,Urban,DE-East,11/25/2021,7/21/2029,"$1,661.11 ",6UY2MJ2NG63
+Renters,Medium,Renewal,Remote,DE-East,5/21/2024,10/23/2025,"$3,629.22 ",2QP4VG9KV83
+Farms,Very High,Renewal,Rural,MD-North,7/17/2024,10/3/2027,"$3,262.14 ",2JH5FX8XJ83
+Farms,High,Lapsed,Rural,NC-Coastal,1/23/2019,5/25/2028,"$1,200.08 ",3GM7HV8NX86
+Commercial Property,,Lapsed,Urban,PA-Central,7/18/2021,1/1/2029,$710.71 ,5GA3Q80JJ12
+Farms,Very High,Pending,Rural,NC-Coastal,6/10/2024,3/14/2029,"$1,372.75 ",4A30Y48DK65
+Renters,Medium,Lapsed,Rural,PA-Central,4/2/2022,11/20/2030,"$3,901.59 ",1UG1GN2GG52
+Renters,Low,Renewal,Remote,DE-East,3/22/2024,5/7/2027,$424.21 ,7NX3TA4CF51
+,Low,Active,Remote,NC-Coastal,1/15/2019,6/14/2030,"$2,994.23 ",4J31AU6JK89
+Farms,Medium,Renewal,Remote,KS-Central,2/4/2023,1/26/2028,"$4,381.10 ",8YR7JQ8NC46
+Farms,High,Active,Urban,MD-North,7/26/2024,5/24/2026,$390.91 ,3FQ5GN9CT46
+Renters,High,Lapsed,,DE-East,3/7/2021,1/2/2027,"$4,961.94 ",6M15WX1XU28
+Commercial Property,High,Pending,Rural,PA-Central,11/13/2021,9/15/2028,"$2,700.07 ",9GR1GD1YW37
+Umbrella,Low,Cancelled,Remote,KS-Central,1/24/2023,2/22/2025,$875.91 ,5V16EG9WV14
+Farms,Very High,Cancelled,Urban,MO-South,11/5/2021,10/7/2026,"$2,379.86 ",7HC9F01UN72
+Commercial Property,Very High,Lapsed,Remote,MD-North,11/1/2023,11/21/2030,"$2,180.60 ",1CR4TY2CG68
+Homeowners,Medium,Lapsed,Rural,KS-Central,5/14/2019,6/13/2026,"$1,203.76 ",2G70VU6JN51
+Farms,High,Lapsed,Remote,DE-East,3/23/2019,12/21/2028,$997.42 ,2XD3KP4HT10
+Renters,,Cancelled,Urban,VA-Piedmont,10/24/2024,6/6/2027,"$4,838.72 ",8XM9AM3TD50
+Commercial Property,Low,Lapsed,Suburban,MO-South,11/3/2019,1/31/2029,$565.67 ,1MG7JD2PW76
+Homeowners,,Active,Rural,NC-Coastal,1/10/2023,4/19/2026,"$2,567.53 ",9HC3VK5NN84
+Commercial Property,High,Cancelled,Remote,SC-Lowcountry,6/18/2021,10/14/2026,"$2,014.79 ",4GE7FC4WT05
+Homeowners,Low,Cancelled,Rural,DE-East,7/4/2020,3/18/2028,"$3,034.62 ",7EF5W69TF97
+Homeowners,High,Cancelled,Remote,MO-South,8/9/2021,9/10/2025,"$2,393.05 ",9AQ5MH0FM97
+Renters,High,Lapsed,Suburban,NC-Coastal,4/28/2024,2/24/2029,"$2,037.33 ",9E37H63UH90
+Commercial Property,Low,Lapsed,Remote,VA-Piedmont,7/4/2019,5/25/2027,"$1,562.49 ",9WE3RJ4XY77
+Commercial Property,Low,Active,Suburban,SC-Lowcountry,10/31/2019,5/26/2026,"$4,470.28 ",6UR1K96GX72
+Farms,,Cancelled,Urban,SC-Lowcountry,11/29/2024,10/10/2028,"$3,638.26 ",2TQ0G77DP53
+Homeowners,High,Renewal,Rural,VA-Piedmont,9/21/2023,3/8/2028,$575.26 ,3G40KJ9YR59
+Commercial Property,Medium,Lapsed,Remote,NC-Coastal,10/4/2021,2/6/2025,"$2,647.82 ",4A11GD3UC56
+Farms,,Cancelled,Urban,PA-Central,7/4/2022,5/17/2030,"$2,013.95 ",4Y67MH9WM95
+Commercial Property,Very High,Lapsed,Urban,MO-South,12/19/2023,3/18/2030,"$4,217.04 ",7HD8GG6UA95
+Umbrella,Very High,Lapsed,Rural,PA-Central,1/13/2020,1/25/2029,$367.97 ,1J73RH5WM34
+Renters,Medium,Lapsed,Remote,NC-Coastal,4/20/2021,3/24/2027,"$3,004.51 ",9CJ2D93CV09
+Farms,High,Cancelled,Urban,MD-North,2/21/2019,4/8/2030,"$2,384.74 ",1F24ED3VD45
+Commercial Property,Low,Pending,Rural,NC-Coastal,1/25/2020,1/28/2027,"$2,531.73 ",8QN1X56PA41
+,High,Renewal,Urban,NC-Coastal,2/24/2022,9/19/2025,"$2,654.87 ",5YY2DM1CX64
+Umbrella,Medium,Lapsed,Rural,PA-Central,7/24/2024,2/14/2029,"$4,295.71 ",6HW0RJ9PG73
+Umbrella,High,Renewal,Remote,DE-East,5/31/2023,5/3/2028,$583.20 ,5KY0N39AK22
+Homeowners,Medium,Active,Rural,MO-South,8/1/2023,6/28/2030,"$1,680.84 ",1AK7NA6FJ10
+Homeowners,High,Cancelled,Urban,MD-North,12/17/2021,6/2/2027,$802.96 ,3UC5M19VR72
+Commercial Property,High,Cancelled,Rural,DE-East,7/27/2019,11/20/2030,"$4,568.71 ",7VG6T17AK19
+Renters,Medium,Pending,Rural,DE-East,2/16/2023,12/6/2029,"$1,434.70 ",2T26XE9AX47
+Homeowners,Very High,Pending,Suburban,NC-Coastal,2/4/2021,3/8/2027,"$2,099.80 ",6J84E89EP25
+Commercial Property,Low,Renewal,Rural,NC-Coastal,10/22/2020,7/13/2025,"$1,174.09 ",1AT6R47UR52
+Commercial Property,High,Pending,Urban,MO-South,4/1/2021,2/5/2026,$424.16 ,7T94P83EH84
+Umbrella,Medium,Active,Remote,NC-Coastal,12/19/2020,8/21/2029,"$3,722.36 ",2KV5UV5HY45
+Homeowners,Medium,Active,Urban,VA-Piedmont,6/8/2021,9/11/2025,"$2,516.05 ",8UH7K42AD82
+Renters,Very High,Lapsed,Suburban,PA-Central,12/14/2022,5/18/2025,"$3,014.24 ",3MK8AP6KQ47
+Commercial Property,High,Active,Remote,VA-Piedmont,8/29/2023,5/25/2026,$307.66 ,1CC5G54HN54
+Renters,Very High,Lapsed,Remote,KS-Central,12/14/2020,8/23/2027,$588.40 ,3W48D43GT53
+Commercial Property,Medium,Pending,Rural,MO-South,1/4/2021,12/1/2029,"$4,092.37 ",4E89YJ3DU30
+Commercial Property,Medium,Lapsed,Suburban,KS-Central,2/13/2021,1/2/2027,$846.04 ,2NR5HJ0GW02
+Umbrella,Very High,Renewal,Rural,MO-South,8/25/2023,6/29/2027,"$4,673.26 ",8E17F99XY14
+Homeowners,Medium,Cancelled,Remote,NC-Coastal,8/27/2022,3/10/2029,$536.63 ,3QP6VF0FC32
+Umbrella,Very High,Cancelled,Remote,PA-Central,4/13/2023,4/22/2026,"$1,855.91 ",5KA8D28HJ49
+Renters,Medium,Cancelled,Suburban,MO-South,8/22/2020,8/21/2025,$717.27 ,4J86PT7DY48
+Homeowners,Low,Pending,Remote,PA-Central,7/26/2023,7/12/2029,"$4,840.64 ",3M92H46EE45
+Farms,Low,Lapsed,Suburban,VA-Piedmont,3/5/2023,3/20/2029,"$2,657.24 ",8PR6V04UT62
+Homeowners,Medium,Renewal,Remote,SC-Lowcountry,11/6/2023,7/29/2028,"$1,720.61 ",5NU9XH0QW55
+Umbrella,Medium,Active,Urban,MO-South,7/12/2022,9/1/2028,"$1,964.12 ",2HV2YG7JH78
+Umbrella,High,Pending,Suburban,DE-East,7/22/2019,12/25/2026,"$3,711.86 ",2K16HQ5YT11
+Umbrella,Low,Renewal,Remote,NC-Coastal,6/18/2021,4/8/2025,"$1,927.57 ",9Y25X31WX79
+Renters,Low,Pending,Suburban,DE-East,4/26/2023,4/25/2028,"$1,736.44 ",8CC6UC9WP69
+Commercial Property,Medium,Pending,,MO-South,2/18/2024,11/12/2027,"$1,189.93 ",7QH7YT3EP58
+Umbrella,High,Pending,Suburban,SC-Lowcountry,11/15/2019,7/23/2025,"$4,104.22 ",9D99E16RV66
+Farms,Low,Pending,Remote,MO-South,6/21/2021,11/22/2025,"$4,089.46 ",6NT1WK7FE45
+Umbrella,Medium,Cancelled,Rural,KS-Central,2/25/2020,3/21/2025,"$3,560.42 ",9WT4X03FV50
+Commercial Property,Low,Active,Urban,VA-Piedmont,5/3/2022,6/12/2025,"$4,894.88 ",5YY3NK0EU77
+Homeowners,Low,Active,Suburban,KS-Central,7/17/2021,3/3/2029,"$2,653.18 ",9J44Q41PU21
+Farms,Low,Lapsed,Remote,VA-Piedmont,11/24/2024,1/27/2029,"$4,115.12 ",3DW5T61VV85
+Renters,Low,Pending,Suburban,VA-Piedmont,3/25/2024,6/2/2026,"$4,678.50 ",3DH2N28CJ64
+Commercial Property,Medium,Active,Urban,VA-Piedmont,5/6/2022,1/22/2028,"$2,342.37 ",5VX7F40AH71
+Farms,High,Renewal,Suburban,DE-East,11/19/2021,3/4/2025,$516.63 ,9TV8VG7RH65
+Homeowners,Low,Renewal,Remote,SC-Lowcountry,6/15/2019,9/14/2026,"$4,188.28 ",9RH4UX8UU02
+Umbrella,Low,Lapsed,Remote,NC-Coastal,10/17/2020,9/3/2027,"$2,491.13 ",2WG7PJ4RH81
+Farms,Medium,Lapsed,,NC-Coastal,8/20/2022,5/12/2025,"$4,503.33 ",4UM2C13UT00
+Renters,Medium,Cancelled,Suburban,DE-East,10/5/2020,8/23/2029,"$3,248.19 ",7QP4PN6VQ31
+Renters,Medium,Lapsed,Rural,DE-East,2/21/2019,1/6/2025,"$2,662.69 ",7FR7NH1RF06
+Umbrella,Very High,Active,Rural,PA-Central,8/3/2021,3/25/2030,"$4,969.72 ",6CV1AN1GX63
+Umbrella,High,Active,Remote,DE-East,11/7/2020,10/12/2029,"$4,541.40 ",6AF2FD7QV17
+Farms,High,Lapsed,Suburban,VA-Piedmont,11/27/2019,3/17/2028,"$2,790.64 ",6ME0U23RF66
+Umbrella,Very High,Pending,,DE-East,12/21/2022,5/26/2030,"$4,039.55 ",5UC6DC9VC92
+,High,Active,Remote,VA-Piedmont,9/22/2022,12/8/2029,$473.96 ,9JV9X65RR43
+Umbrella,High,Lapsed,Suburban,SC-Lowcountry,4/14/2024,11/13/2027,"$2,978.80 ",5WK9CF2JN78
+Umbrella,High,Renewal,Rural,KS-Central,12/3/2021,2/26/2030,"$4,923.36 ",1Q48FT4TC56
+Umbrella,High,Cancelled,Urban,MO-South,12/16/2021,7/22/2029,$360.07 ,9Q03TP1AV52
+Farms,Low,Renewal,Suburban,MO-South,4/19/2024,7/12/2029,"$2,202.51 ",5X78FG4WX38
+Farms,Very High,Cancelled,Suburban,VA-Piedmont,9/23/2020,2/27/2026,"$4,422.70 ",9QH7RA7MR91
+Farms,High,Lapsed,Urban,DE-East,12/11/2022,3/9/2027,"$3,767.36 ",1KR7DJ7HG28
+Homeowners,High,Cancelled,Urban,SC-Lowcountry,9/17/2022,7/10/2025,"$3,272.42 ",4A08AD3UQ87
+Commercial Property,Very High,Renewal,Suburban,MD-North,10/29/2023,4/5/2026,"$4,544.68 ",3E34CR1AG88
+Renters,High,Pending,,MD-North,7/8/2024,9/8/2029,"$4,560.80 ",1MQ8PD3NH47
+Renters,High,Active,Rural,NC-Coastal,12/7/2019,1/16/2030,"$2,633.38 ",8YP5J98WT74
+Commercial Property,Medium,Lapsed,Rural,MD-North,2/5/2019,7/25/2028,$645.64 ,2J88R25UR93
+Commercial Property,Low,Renewal,Remote,KS-Central,6/5/2023,1/23/2029,$943.36 ,3UR3N94TU07
+Umbrella,High,Renewal,Remote,DE-East,4/29/2021,11/11/2025,$549.38 ,4MT3PY0AW46
+Umbrella,Very High,Pending,Rural,VA-Piedmont,10/16/2022,1/10/2026,"$4,378.36 ",9DY4G57KY12
+Umbrella,Medium,Renewal,Rural,PA-Central,6/20/2019,6/15/2027,"$3,516.70 ",9NQ0TJ1KK80
+Farms,Very High,Active,Remote,PA-Central,12/8/2022,3/19/2029,"$3,994.35 ",9CK8CH6TJ65
+Renters,Medium,Pending,Rural,PA-Central,1/25/2023,8/3/2030,$959.18 ,8E64DC9VV77
+,High,Pending,Remote,NC-Coastal,7/14/2019,5/24/2026,"$2,994.97 ",1R83FR2QF44
+Renters,High,Renewal,Rural,SC-Lowcountry,11/29/2023,12/19/2030,"$3,405.18 ",3G19KY3AH85
+Commercial Property,Very High,Cancelled,Suburban,VA-Piedmont,10/1/2023,1/7/2028,$703.31 ,3Y78HH1QR36
+Commercial Property,Very High,Lapsed,Remote,SC-Lowcountry,5/31/2020,7/16/2027,$360.48 ,8HU5M67FY87
+Renters,Very High,Renewal,Rural,NC-Coastal,3/1/2024,11/6/2028,"$3,686.47 ",8J25Q42DR09
+Renters,Low,Cancelled,Remote,DE-East,9/30/2020,3/29/2027,"$4,650.41 ",4P04TJ9QE03
+Renters,Medium,Cancelled,Urban,MO-South,1/26/2022,10/12/2028,"$3,021.23 ",1VR8VU3NJ02
+Homeowners,Low,Lapsed,Urban,PA-Central,4/17/2019,8/10/2026,$370.38 ,3TX6HN1EF92
+Commercial Property,High,Cancelled,Rural,MO-South,8/15/2019,5/6/2026,"$2,992.29 ",5NH0A10UW81
+Umbrella,High,Pending,Urban,MO-South,8/7/2022,6/1/2027,"$1,374.83 ",4TD6KA9CW95
+Renters,Low,Pending,Urban,VA-Piedmont,1/1/2020,12/1/2027,"$3,501.84 ",5F44MH5VK26
+Farms,High,Active,Rural,DE-East,6/7/2019,3/11/2027,"$4,134.24 ",8T19V70AD63
+Commercial Property,,Lapsed,Urban,KS-Central,12/27/2019,4/3/2029,"$2,630.39 ",3FK4W77PR36
+Umbrella,Medium,Lapsed,Remote,VA-Piedmont,8/15/2022,3/17/2026,$761.23 ,8XR0XT5WY50
+,Medium,Pending,Suburban,VA-Piedmont,11/1/2019,5/29/2030,"$1,202.70 ",2VG7JN3XN12
+Homeowners,Low,Pending,Rural,MO-South,1/20/2024,12/18/2028,"$4,607.99 ",8M39F15FD59
+Umbrella,High,Renewal,Urban,PA-Central,12/23/2022,12/22/2028,"$4,933.03 ",5YJ5UK4NY14
+Umbrella,Very High,Cancelled,Rural,MO-South,4/13/2024,4/6/2027,"$1,461.43 ",4A53P54VH56
+Farms,Very High,Renewal,Suburban,PA-Central,8/16/2022,7/28/2028,"$2,800.27 ",2XC2DH2AQ19
+Farms,Medium,Lapsed,Urban,MO-South,5/2/2021,11/28/2029,"$4,085.09 ",5AJ8RY5QG26
+Umbrella,Low,Lapsed,Suburban,DE-East,3/10/2022,1/13/2029,"$1,544.34 ",3D46CW7PY00
+Farms,Very High,Renewal,Suburban,DE-East,12/18/2021,10/4/2028,"$2,638.72 ",7NP6JV7PP96
+Homeowners,Low,Pending,Remote,KS-Central,1/17/2019,2/13/2029,"$4,356.68 ",1JY2VW4UM50
+Commercial Property,Low,Renewal,,MO-South,10/28/2021,5/24/2028,"$3,720.92 ",2EG4D34WH30
+Homeowners,High,Lapsed,Remote,KS-Central,10/16/2022,8/8/2028,"$3,682.39 ",3D92ET9NE16
+Renters,Medium,Renewal,Remote,VA-Piedmont,3/12/2024,10/23/2027,"$4,876.98 ",8RY2E90GF48
+Renters,Very High,Active,Remote,MD-North,9/18/2019,5/29/2027,"$4,040.85 ",2VF4KE2JG82
+Homeowners,Medium,Renewal,Suburban,VA-Piedmont,4/2/2020,6/28/2025,"$1,446.98 ",8RF3RW7ER27
+Farms,High,Active,Suburban,VA-Piedmont,2/7/2021,2/14/2029,$809.06 ,7AE7V32FN19
+Renters,Low,Lapsed,Remote,PA-Central,6/7/2019,8/3/2025,"$4,950.66 ",1TC2G18KE23
+Farms,High,Renewal,Rural,PA-Central,3/29/2024,7/21/2026,"$4,853.03 ",1GY8CU2ND22
+Umbrella,Medium,Renewal,Rural,MD-North,7/24/2021,3/16/2027,"$3,342.30 ",9U44M50YR95
+Commercial Property,Very High,Pending,Rural,PA-Central,5/7/2021,8/16/2025,"$3,656.99 ",6R99AM4YT81
+Commercial Property,,Lapsed,Rural,PA-Central,5/2/2024,1/8/2027,"$1,696.62 ",6TV2ER8EG62
+Renters,Low,Pending,,MO-South,5/8/2024,12/9/2027,"$4,806.04 ",1DP6E91MD23
+Renters,Very High,Lapsed,Urban,PA-Central,9/2/2021,3/17/2026,"$2,628.65 ",2AC1K28PR58
+Homeowners,,Pending,Suburban,DE-East,6/17/2019,5/28/2030,"$3,715.36 ",3ME9K37WC30
+Renters,High,Renewal,Rural,KS-Central,1/13/2024,12/10/2025,$326.20 ,1C44FV7JG12
+Renters,Low,Active,Urban,PA-Central,8/29/2019,11/8/2025,$818.80 ,2ER1K66JE70
+Homeowners,Very High,Cancelled,Rural,SC-Lowcountry,6/17/2020,12/30/2030,"$4,096.52 ",1AP4JA2EN98
+Commercial Property,Very High,Active,Remote,NC-Coastal,6/19/2021,4/28/2025,"$4,615.14 ",1EQ6W67VJ41
+Homeowners,High,Pending,Urban,PA-Central,6/30/2023,12/23/2027,"$1,575.52 ",1MK2M21MV73
+Renters,Very High,Pending,Suburban,SC-Lowcountry,9/23/2020,7/1/2028,"$4,286.66 ",4DV8K29KE71
+Commercial Property,High,Pending,Suburban,MD-North,5/15/2020,1/14/2030,"$2,074.12 ",2V02PA1TQ51
+Umbrella,Medium,Active,Urban,MO-South,1/19/2019,9/20/2028,"$2,781.21 ",5UD5HV2PU12
+Renters,High,Pending,Suburban,PA-Central,11/7/2022,9/5/2027,$770.55 ,3VK1UC7GP42
+,Medium,Pending,Rural,VA-Piedmont,12/27/2022,11/7/2026,"$1,670.59 ",3GE2NT5GG57
+Homeowners,High,Pending,Rural,NC-Coastal,1/28/2022,4/3/2030,"$3,693.92 ",8MD0PF9XW58
+Renters,High,Cancelled,Suburban,DE-East,6/3/2019,2/14/2027,"$4,666.00 ",8CG0GE0NN14
+Farms,Medium,Lapsed,Urban,MO-South,10/10/2022,3/28/2027,"$4,440.30 ",4JG7R46XW07
+Commercial Property,Low,Active,Remote,DE-East,4/3/2024,4/24/2028,$846.33 ,8N38N92YV37
+Homeowners,Medium,Active,Urban,NC-Coastal,6/25/2021,12/12/2029,$860.18 ,6HF8YT6CA47
+Homeowners,Very High,Pending,Remote,KS-Central,3/8/2024,1/5/2027,"$1,462.12 ",7E11NK0VD79
+Homeowners,Medium,Cancelled,Urban,VA-Piedmont,8/10/2021,7/15/2030,"$3,018.09 ",1KC6RR5AJ58
+Umbrella,Very High,Active,,VA-Piedmont,7/5/2019,12/26/2026,"$4,329.74 ",1U80K61QM55
+Renters,Medium,Pending,Urban,DE-East,6/19/2020,9/2/2027,"$3,623.17 ",4V45FW7CG19
+Farms,High,Renewal,Urban,SC-Lowcountry,7/27/2024,7/21/2028,"$3,759.99 ",2HQ0Y46DM33
+Commercial Property,Very High,Active,Suburban,DE-East,4/19/2024,4/7/2028,"$3,777.77 ",2D32QG4HW42
+Homeowners,Medium,Renewal,Rural,VA-Piedmont,1/2/2023,12/11/2026,"$3,008.67 ",2JY2E53PA93
+Renters,Low,Renewal,Suburban,KS-Central,2/15/2022,8/13/2026,"$3,268.66 ",9TV3MY7MN90
+Umbrella,,Lapsed,Urban,MD-North,7/1/2022,9/21/2027,"$2,513.83 ",4UN1GE4NC36
+Umbrella,Very High,Pending,Urban,KS-Central,5/9/2023,3/31/2026,"$2,563.24 ",3P93Y74PP99
+Commercial Property,Medium,Renewal,Urban,SC-Lowcountry,9/14/2021,7/19/2025,"$2,137.50 ",2NA7P37GK76
+Renters,Medium,Lapsed,Suburban,MD-North,5/12/2019,9/25/2028,"$3,534.25 ",3UW7G23UN32
+Farms,Low,Cancelled,Suburban,VA-Piedmont,7/20/2023,4/14/2029,"$3,742.10 ",4HK8NH0RY95
+Commercial Property,Medium,Active,Urban,VA-Piedmont,11/11/2021,4/26/2028,"$4,018.61 ",4ME7RU8UG31
+Commercial Property,Medium,Lapsed,Urban,SC-Lowcountry,6/2/2020,3/16/2030,"$2,020.55 ",6WN2TA2WY60
+Farms,Medium,Renewal,Urban,MD-North,8/13/2023,2/17/2029,"$3,349.38 ",5CK7ND3UN80
+Umbrella,High,Renewal,Rural,NC-Coastal,4/29/2021,7/18/2029,"$2,185.67 ",6GN4A59NG78
+Umbrella,Low,Lapsed,Urban,SC-Lowcountry,7/5/2019,4/28/2030,"$2,808.21 ",7KY8AN1DW93
+Commercial Property,High,Cancelled,Rural,NC-Coastal,2/17/2022,9/2/2026,"$3,296.44 ",5KE7DC2VP09
+Farms,Low,Cancelled,Rural,MO-South,7/17/2022,4/5/2025,"$2,536.70 ",2AW4M00DY62
+Farms,,Renewal,Rural,NC-Coastal,8/24/2021,7/20/2029,"$2,608.70 ",9P17ET7XU61
+Commercial Property,Low,Pending,Suburban,MD-North,4/3/2022,5/3/2028,"$4,783.00 ",8Q06JT4YU23
+Homeowners,Low,Cancelled,Rural,PA-Central,2/4/2022,8/27/2026,"$1,572.96 ",1ER6DW5PV35
+Farms,Medium,Pending,Rural,MD-North,10/2/2020,3/25/2030,"$3,888.20 ",5N00X81VG16
+Umbrella,High,Lapsed,Rural,MD-North,12/22/2024,12/7/2030,"$1,066.76 ",5QJ8AP8YC12
+Commercial Property,High,Active,Remote,SC-Lowcountry,11/15/2023,11/28/2026,"$1,287.34 ",6N47YM8KU54
+Renters,Very High,Pending,Suburban,PA-Central,4/23/2023,7/7/2030,"$3,122.20 ",7Q22UF2GV91
+Homeowners,Medium,Lapsed,Urban,NC-Coastal,4/7/2021,9/4/2026,"$2,568.41 ",6RY5NG9JT60
+Commercial Property,Low,Pending,Rural,PA-Central,4/21/2023,7/11/2029,"$3,345.82 ",8FP9PX4CF78
+Umbrella,High,Cancelled,Suburban,DE-East,5/10/2024,5/4/2027,"$1,787.89 ",1DU9WX4QK47
+Umbrella,Medium,Cancelled,Urban,NC-Coastal,6/15/2020,1/3/2028,"$4,648.52 ",3F61TA7PY42
+Homeowners,Low,Renewal,Suburban,VA-Piedmont,5/12/2023,8/14/2026,"$4,405.73 ",4YT1H25MX03
+Commercial Property,Medium,Cancelled,Urban,VA-Piedmont,8/17/2022,4/6/2025,"$4,953.53 ",5XV3UC0WV16
+Commercial Property,,Renewal,Remote,MD-North,4/3/2021,6/22/2026,"$3,892.49 ",3F01F52XT84
+Commercial Property,,Cancelled,Rural,KS-Central,9/16/2021,3/16/2028,"$4,680.20 ",7T43GR0CU06
+Umbrella,High,Active,Remote,MO-South,9/5/2019,8/16/2028,"$4,275.17 ",5UP5DK8ER04
+Homeowners,Medium,Cancelled,Urban,MO-South,3/13/2022,6/13/2026,$347.00 ,4YY8YY3UK21
+Farms,Medium,Active,Suburban,SC-Lowcountry,10/21/2022,7/29/2025,"$1,019.25 ",3PT7E35TU85
+Commercial Property,High,Pending,Remote,DE-East,10/26/2019,6/25/2025,"$3,357.52 ",5N54P33RP21
+Farms,Medium,Pending,Suburban,KS-Central,3/5/2024,5/23/2027,"$1,197.21 ",9M02GR5MU56
+Farms,Low,Active,,MO-South,11/28/2020,2/8/2029,"$2,541.49 ",6Q60FA8CG44
+Homeowners,High,Renewal,Urban,MD-North,11/2/2022,11/2/2028,"$3,941.53 ",2AT0YN3TU42
+Renters,High,Pending,Rural,MD-North,3/16/2020,12/3/2027,"$4,897.37 ",8TV8XK2WN14
+Renters,Low,Renewal,Urban,KS-Central,9/22/2020,8/5/2030,"$3,904.77 ",5E86EJ2KY66
+Farms,High,Pending,Rural,MO-South,5/6/2023,10/5/2027,"$4,130.91 ",8M09YC7YF91
+Homeowners,High,Renewal,Rural,DE-East,6/15/2023,8/24/2027,"$2,844.50 ",1FD6AX7WE41
+Commercial Property,High,Active,Rural,DE-East,8/5/2023,4/23/2029,$311.40 ,9VC6AR8PW87
+Commercial Property,Low,Active,Urban,NC-Coastal,10/25/2022,12/1/2028,"$4,071.37 ",1FV0PR1VR24
+Homeowners,Very High,Lapsed,Urban,PA-Central,10/9/2024,6/1/2027,"$1,621.55 ",7F08TQ7UM03
+Renters,Low,Active,Remote,MD-North,8/23/2019,10/19/2028,"$4,478.06 ",8NG4FQ6KN86
+Umbrella,Medium,Lapsed,Remote,NC-Coastal,8/22/2020,8/20/2028,$597.10 ,5UE1VH5FY79
+Renters,Very High,Lapsed,Remote,MD-North,2/21/2019,5/31/2026,"$2,880.46 ",2GF5Q42GV35
+Commercial Property,High,Cancelled,Urban,NC-Coastal,7/9/2022,2/17/2030,"$4,169.62 ",2UX4PX0MY26
+Renters,Medium,Active,Remote,MO-South,2/8/2024,7/4/2029,"$3,624.04 ",7FV0ND5KE74
+Farms,Very High,Active,Remote,NC-Coastal,2/22/2022,5/15/2028,"$4,006.81 ",1YP6PC0AJ35
+Homeowners,Very High,Active,Rural,MD-North,12/20/2022,10/4/2027,"$2,491.52 ",5FR8NN8QT03
+Homeowners,Medium,Active,Suburban,MD-North,9/17/2022,12/18/2028,"$3,138.58 ",1GH8TQ1UD73
+Renters,,Lapsed,Remote,MD-North,9/8/2024,8/3/2025,"$4,484.32 ",7C71UT7KX77
+Homeowners,Medium,Lapsed,Suburban,NC-Coastal,8/5/2022,3/16/2025,$927.85 ,6RA3HR5EG45
+Homeowners,Medium,Pending,Rural,KS-Central,5/15/2022,3/17/2026,"$3,744.52 ",2R29HT3YK49
+Renters,High,Renewal,Remote,MD-North,8/24/2024,9/1/2028,"$4,764.67 ",3XC8YN8YP12
+Renters,Medium,Active,,VA-Piedmont,5/11/2024,5/9/2028,"$2,620.26 ",2KR4PM9GD48
+Commercial Property,Medium,Cancelled,Suburban,KS-Central,10/1/2024,12/27/2029,"$1,371.44 ",1M65XH7CQ70
+Farms,,Lapsed,Suburban,MD-North,7/1/2023,4/15/2027,"$1,648.57 ",4DX3HR5PE96
+Farms,High,Active,Remote,SC-Lowcountry,3/23/2024,3/14/2029,$739.94 ,4HN0FY5CU95
+Commercial Property,Low,Pending,Suburban,SC-Lowcountry,11/17/2023,2/22/2028,"$4,014.03 ",7E17CE4RH75
+Renters,Very High,Active,Suburban,VA-Piedmont,9/9/2021,11/9/2029,"$4,567.85 ",2C14Q89PU47
+Umbrella,Medium,Active,Urban,DE-East,12/24/2020,12/12/2027,"$2,900.12 ",4N94UW0CN00
+Farms,Medium,Renewal,Rural,MO-South,8/31/2022,10/29/2027,"$2,589.74 ",2JN8HJ1XH60
+Umbrella,Low,Renewal,Remote,SC-Lowcountry,11/26/2022,7/25/2029,"$2,322.91 ",6TM1XD5NR03
+Renters,High,Lapsed,Suburban,SC-Lowcountry,11/9/2024,9/17/2027,"$4,486.55 ",9VR3H61VU37
+,Low,Pending,Suburban,SC-Lowcountry,2/7/2023,4/25/2029,"$1,296.04 ",1PE7KG6WQ95
+Umbrella,Low,Active,Remote,KS-Central,8/29/2021,4/26/2027,"$3,901.56 ",3QH0K63CJ55
+Renters,High,Pending,Rural,PA-Central,9/22/2022,8/17/2025,"$4,590.32 ",8UA0MA1XV54
+Renters,Very High,Lapsed,Rural,SC-Lowcountry,9/29/2022,5/20/2026,"$1,921.26 ",2V91TY9FH07
+Farms,High,Cancelled,Urban,KS-Central,4/29/2024,1/21/2025,"$4,476.85 ",1AA0NQ7PH21
+Commercial Property,High,Active,Urban,NC-Coastal,7/24/2021,1/14/2026,"$2,829.26 ",5MP9WA5TF92
+Farms,Low,Lapsed,Remote,NC-Coastal,5/27/2020,4/7/2027,"$3,806.71 ",8MR1FC4WW89
+Umbrella,Medium,Active,Remote,VA-Piedmont,12/23/2021,7/25/2028,"$3,499.87 ",9YH2QW4CK02
+Farms,High,Renewal,Suburban,VA-Piedmont,5/3/2024,11/9/2028,"$2,199.40 ",2YW8E77KR00
+Umbrella,Medium,Pending,Remote,NC-Coastal,8/4/2020,12/25/2030,"$4,546.32 ",5K68H49NH25
+Umbrella,Medium,Renewal,Remote,MO-South,5/5/2019,4/1/2029,"$2,869.49 ",7PF4X55DQ24
+Farms,High,Lapsed,Urban,VA-Piedmont,11/13/2024,6/14/2027,"$1,665.64 ",5QN1N32RN94
+Renters,Very High,Renewal,Rural,MD-North,12/26/2020,9/13/2025,"$2,068.65 ",2P60W28JR00
+Homeowners,Low,Lapsed,Rural,MD-North,2/8/2020,3/11/2027,$839.12 ,8KW7C37AH04
+Farms,Very High,Pending,Urban,PA-Central,9/19/2022,2/26/2027,"$4,935.34 ",8KT9HR0TC38
+Commercial Property,,Active,Remote,VA-Piedmont,4/18/2024,5/9/2029,$382.49 ,5M36GE2JJ09
+Renters,Very High,Active,Rural,DE-East,6/3/2023,1/30/2029,"$4,827.69 ",6J97TD7DU14
+Commercial Property,Medium,Renewal,Suburban,SC-Lowcountry,7/26/2021,10/18/2025,"$3,471.11 ",5A46RQ5XR84
+Renters,High,Lapsed,Rural,DE-East,7/1/2024,9/26/2026,"$4,530.40 ",6J37PJ8WV81
+Homeowners,Low,Lapsed,Urban,MD-North,6/18/2021,8/21/2027,"$1,709.11 ",3GX9M70UF26
+Farms,High,Lapsed,Suburban,KS-Central,5/22/2023,5/7/2026,"$2,259.31 ",6GA7MT2RU02
+Farms,Very High,Lapsed,Rural,VA-Piedmont,3/2/2024,9/24/2025,"$1,733.72 ",7GY5YN8KK73
+Commercial Property,Medium,Cancelled,Rural,KS-Central,7/24/2019,9/2/2028,$659.15 ,9VN4H50CU40
+Farms,Very High,Pending,Urban,VA-Piedmont,5/19/2024,12/25/2028,"$4,240.63 ",6EE3PP2PM18
+Commercial Property,Very High,Lapsed,Remote,PA-Central,3/30/2020,8/15/2027,"$2,757.21 ",6NF5W59PN01
+Umbrella,Low,Lapsed,Rural,MD-North,8/7/2019,2/8/2027,"$3,119.10 ",9R27ET4XW71
+Renters,High,Lapsed,Remote,MO-South,6/11/2023,7/18/2029,"$3,415.76 ",3JT5TU8PH89
+Farms,Medium,Pending,Remote,VA-Piedmont,1/22/2020,12/31/2027,"$3,931.17 ",1N34TV3VG34
+Umbrella,High,Renewal,Suburban,MO-South,1/4/2024,8/11/2025,"$2,508.39 ",6AK4EH4RT37
+Umbrella,High,Lapsed,Remote,MO-South,10/20/2024,6/22/2028,$503.59 ,1TT6QH8HT54
+Renters,Very High,Renewal,Suburban,MO-South,11/24/2024,8/26/2029,"$3,716.87 ",4NJ0XQ7RG37
+Umbrella,Very High,Pending,Rural,KS-Central,8/19/2023,4/1/2026,"$4,679.24 ",9DK8D44QQ80
+Renters,Medium,Pending,,DE-East,9/26/2021,5/15/2030,"$2,448.38 ",4DD3G88DR70
+Farms,Low,Pending,Suburban,MO-South,1/14/2023,7/3/2025,$990.32 ,7Q53Q17DW83
+Homeowners,Low,Pending,Urban,SC-Lowcountry,2/1/2024,9/8/2026,"$1,402.89 ",7K38W66EY04
+Homeowners,Low,Cancelled,Remote,SC-Lowcountry,7/18/2023,4/11/2030,"$1,345.46 ",7Y45TJ2HW67
+Commercial Property,Medium,Renewal,Rural,MO-South,10/12/2022,8/15/2025,"$3,417.64 ",8K16WR5KF99
+Commercial Property,Very High,Active,Urban,DE-East,10/31/2023,3/1/2028,"$2,047.66 ",6DC0T52GM58
+Renters,Low,Renewal,Remote,MD-North,12/8/2021,1/18/2029,"$4,738.38 ",5QD5C98RF42
+Farms,Low,Lapsed,Urban,VA-Piedmont,4/26/2021,5/14/2025,"$1,427.91 ",2XH8AQ7MM65
+Umbrella,Very High,Pending,Urban,MD-North,1/2/2019,8/21/2030,"$3,675.70 ",7YC7F92QC89
+Commercial Property,Medium,Lapsed,Remote,MD-North,9/5/2020,11/1/2030,"$1,915.03 ",2TU8CJ2XA74
+Renters,Medium,Renewal,Urban,PA-Central,4/3/2022,2/12/2026,"$4,497.80 ",2F50YK0NX22
+Homeowners,High,Renewal,Remote,MO-South,7/10/2019,10/8/2028,"$2,833.55 ",6QC9F79CM70
+Homeowners,High,Active,Rural,SC-Lowcountry,3/29/2024,5/22/2030,"$2,175.23 ",6X88KW1DQ74
+Homeowners,Medium,Renewal,,MO-South,11/23/2019,12/14/2026,$780.69 ,4J73AR2HW28
+Farms,Low,Cancelled,Remote,PA-Central,1/2/2023,1/5/2028,$453.70 ,2DK5XD2VE20
+Homeowners,High,Cancelled,Rural,KS-Central,10/8/2024,6/23/2030,"$4,188.99 ",4XF3R40WJ08
+Homeowners,Very High,Active,Suburban,SC-Lowcountry,4/7/2021,10/7/2030,"$4,775.46 ",3HC8EW3HN45
+Renters,,Cancelled,Remote,PA-Central,11/25/2019,6/19/2030,"$2,887.74 ",5UV8KA3GF79
+,Low,Lapsed,Urban,NC-Coastal,1/14/2020,6/29/2029,"$4,846.38 ",6DC2T29QH31
+Farms,Low,Pending,Urban,DE-East,4/1/2019,8/20/2029,$611.71 ,4XY1C20KA11
